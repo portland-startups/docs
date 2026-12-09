@@ -17,6 +17,8 @@ If you're interested in a quick tutorial on Portland startup community resources
 
 Here's a separately maintained spreadsheet of resources for the Portland startup community (Thanks, https://github.com/incanus!):   https://skylab.portland.or.us/
 
+Looking for the companies themselves? Here's an A–Z list of Portland startups, past and present, with the exited and defunct ones marked: https://github.com/portland-startups/docs/blob/master/startups.rst
+
 And if you're on Bluesky looking to add a smattering of Portland and Oregon folks, these Starter Packs may help
 
 - PDX Tech https://go.bsky.app/LYrfH44
