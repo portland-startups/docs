@@ -17,6 +17,8 @@ If you're interested in a quick tutorial on Portland startup community resources
 
 Here's a separately maintained spreadsheet of resources for the Portland startup community (Thanks, https://github.com/incanus!):   https://skylab.portland.or.us/
 
+Looking for the companies themselves? Here's an A–Z list of Portland startups, past and present, with the exited and defunct ones marked: https://github.com/portland-startups/docs/blob/master/startups.rst
+
 And if you're on Bluesky looking to add a smattering of Portland and Oregon folks, these Starter Packs may help
 
 - PDX Tech https://go.bsky.app/LYrfH44
@@ -186,6 +188,7 @@ Venture Capital
 - Founder First Fund (https://www.founderfirst.vc/)
 - Ideaship (https://ideashipfund.com)
 - Long Way Ventures (fka Cascade Seed Fund) (https://longwayvc.com/)
+- Mesh (https://mesh.vc/)
 - Next Ventures (https://www.nextventures.com/)
 - Oregon Sports Angels (https://oregonsportsangels.org/)
 - Oregon Venture Fund (https://oregonventurefund.com/) (formerly known as Oregon Angel Fund)
@@ -198,8 +201,8 @@ Venture Capital
 - The BFM Fund™ (https://www.bfm.fund/)
 - TiE Angels (https://www.tieoregon.org/programs/oregon-tie-angels)
 - Voyager Capital (http://www.voyagercapital.com/)
+- Willamette Valley Capital (https://willamette.vc/)
 - Women's Venture Capital Fund (https://www.womensvcfund.com/)
-
 
 
 
