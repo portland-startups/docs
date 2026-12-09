@@ -1,0 +1,746 @@
+Portland, Oregon, startups
+==========================
+
+This is an admittedly imperfect list of Portland startups. But it's a start. Please make suggestions, edits, and refinements so that this can be a more comprehensive list.
+
+Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Names link to the company's home page where it still exists. "(Exited)" marks companies that were acquired, merged, or went public. "(Defunct)" marks companies that no longer exist. When the status of a startup changes, please leave the name and append the status within parens.
+
+- 19Marketplace (Defunct)
+- `360 Sierra <https://www.360sierra.com>`__
+- 38 Zeros (Defunct)
+- `4-tell <https://4-tell.com>`__ (Exited)
+- A Fourth Act
+- `A Kids Company About <https://akidsco.com>`__
+- AboutUs (Defunct)
+- Accumulus
+- Active Reload (Defunct)
+- Adherial
+- `Agilyx <https://www.agilyx.com>`__
+- `Airbrx <https://airbrx.ai>`__
+- Alder (Defunct)
+- `AlignICP <https://www.alignicp.com>`__
+- `Allegory Studios <https://allegory.world>`__
+- Alma
+- Alum.ni (Defunct)
+- `Amplified Wireless Solutions <https://amplifiedwirelesssolutions.com>`__
+- Amplify Interactive (Exited)
+- Amused Now
+- Answerbox
+- Antenna
+- AppFog (Exited)
+- `Appointlet <https://www.appointlet.com>`__
+- AppThwack (Exited)
+- Art Face Off (Defunct)
+- Athlete Path (Exited)
+- Athletemob
+- Audioname (Defunct)
+- `August and Wonder <https://augustwonder.com>`__
+- `Auspere <https://auspere.ai>`__
+- `authentic <https://authenticpx.com>`__
+- Automagically
+- Avatron Software
+- Avnera (Exited)
+- BACN (Exited)
+- `Barrel Bound <https://barrelbound.com>`__
+- BassMasta (Exited)
+- `Bayani Designs <https://www.bayanidesigns.com>`__
+- `beeminder <https://www.beeminder.com>`__
+- Befunky
+- `BEHCA <https://behca.com>`__
+- Betabook
+- BetaTrek
+- `Beyond Pulse <https://beyondpulse.com>`__
+- Bigdaa
+- BikePortland
+- Bilingualhire
+- BioAlgene (Defunct)
+- bitharvest
+- The Bitter Housewife
+- Black Tonic (Defunct)
+- `BladeRunner Energy <https://www.bladerunnerenergy.com>`__
+- Blanket Booster (Defunct)
+- BlitzMetrics
+- BlooperBox (Defunct)
+- `Bluem Nursing <https://www.bluemnursing.com>`__
+- Blueshift
+- `Bobafy <https://foodomatics.com>`__
+- BOGOSolo (Defunct)
+- Book Supply Co
+- Boots n All
+- `Boulder Care <https://www.boulder.care>`__
+- Box Populi (Defunct)
+- Bproud (Defunct)
+- `Brainium Studios <https://brainium.com>`__
+- `Brandlive <https://www.brandlive.com>`__
+- `BreezyFile <https://www.breezyfile.com>`__
+- Brickstr
+- The Brigade
+- Bright Neighbor (Defunct)
+- BrightMD (Exited)
+- BrightWork
+- BrowserMob (Exited)
+- BugShark (Defunct)
+- Bumped
+- `BuzzCutt <https://www.buzzcutt.co>`__
+- `C1 <https://www.c1.ai>`__
+- Cake Systems
+- `Caliko <https://caliko.io>`__
+- Camp Near Me
+- `CampsEZ <https://campsez.com>`__
+- cannecht (Defunct)
+- `Capfora AI <https://capfora.ai>`__
+- Cardsmith
+- `CareCost Estimate <https://carecostestimate.com>`__
+- Carevoyance (Exited)
+- CartoSoft (Defunct)
+- Cascadia Games (Defunct)
+- Cascadia.fm (Exited)
+- `Case of Bass <https://caseofbass.com>`__
+- CASH Music (Defunct)
+- CashStar
+- ccSync (Defunct)
+- `CD Baby <https://cdbaby.com>`__
+- Cedexis (Exited)
+- CelleCast (Defunct)
+- `Celly <http://cel.ly>`__
+- `Cendix <https://www.cendix.com>`__
+- `CenterSpace Software <https://www.centerspace.net>`__
+- CerCis Consulting
+- Chatura (Defunct)
+- ChickTech
+- Chinook Book
+- Chirpify (Defunct)
+- ChoiceA (Defunct)
+- Chroma
+- Churchkey Can Co (Defunct)
+- Circle Media
+- CiteAds
+- `CiviData <https://cividata.com>`__
+- Civil (Defunct)
+- Clear Memorial (Defunct)
+- ClearEdge Power
+- Clibe
+- `Clicky <https://clicky.com>`__
+- Cloudability (Exited)
+- `CloudEngage <https://cloudengage.com>`__
+- `Cloudmanic Labs <https://cloudmanic.com>`__
+- CloudyDays (Defunct)
+- `ClutchPlay Games <https://clutchplaygames.com>`__
+- `The Clymb <https://theclymb.com>`__ (Exited)
+- Coachbase
+- Cocacao
+- cocollage.com
+- `CoCore <https://cocore.dev>`__
+- Code Scouts (Exited)
+- `Cohdoo <https://www.cohdoo.com>`__
+- CoinThink
+- `Cold Connect <https://cold-connect.com>`__
+- COLOURlovers (Exited)
+- comic-rocket.com
+- CommutePays (Defunct)
+- CompanyCraft
+- Concrete5
+- Conscious Box
+- Contenture (Defunct)
+- `ControlBridge.AI <https://controlbridge.ai>`__
+- Conversa Health (Exited)
+- CoolerEmail (Exited)
+- `CoPatient <https://copatient.com>`__
+- Corillian (Exited)
+- Cozy (Exited)
+- CPUsage (Defunct)
+- Creative Market (Exited)
+- Creativity Gamelab
+- Critical Path Software (Exited)
+- Crowd Factory (Exited)
+- `Crowd Supply <https://www.crowdsupply.com>`__
+- `CrowdStreet <https://crowdstreet.com>`__
+- `CSS-Tricks <https://css-tricks.com>`__
+- Cuddle Mattress
+- `Cultured Kindness <https://www.culturedkindness.com>`__
+- `Curiate <https://curiate.app>`__
+- `Customer.io <https://customer.io>`__
+- `D8TAOPS <https://www.d8taops.com>`__
+- DADO Labs
+- DailyPath (Defunct)
+- Dart
+- db clay (Defunct)
+- Dealdar (Defunct)
+- `Decky <https://decky.ai>`__
+- Deconstructed
+- DeepSurface
+- Digischool.me (Defunct)
+- `Digital Trends <https://www.digitaltrends.com>`__
+- Divine Universal Studies
+- DongleKong
+- Dorrbell
+- `dotdotdash <https://dotdotdash.com>`__
+- Dovie (Defunct)
+- `Drawn Hungry <https://www.drawnhungry.com>`__
+- `DroneSeed <https://www.mastreforest.com>`__
+- `dronze <https://dronze.com>`__
+- D.Sole (Defunct)
+- `Dtocs <https://dtocs.com>`__
+- Due.Love (Defunct)
+- Dwellingo
+- Earnings Calls (Defunct)
+- Earth Techling
+- Ecozoom
+- `Edison Gauss <http://www.edisongauss.com>`__
+- Elemental (Exited)
+- `Elevation Lab <https://www.elevationlab.com>`__
+- Eleven
+- `Ella Dean <https://elladean.com>`__
+- Elli
+- EllisLab
+- `embodee <https://www.embodee.com>`__
+- Emoome (Defunct)
+- Emoomee
+- `Empyrean Defense <https://empyreandefense.com>`__
+- Energy Storage Systems
+- `entp <http://entp.com>`__
+- EnviJet
+- `Epipheo <https://epipheo.com>`__
+- ESS Inc (Exited)
+- `Experitas <https://experitas.com>`__
+- Factor.io
+- `Fairly <https://www.fairly.com>`__
+- FastFigures (Defunct)
+- Favery (Defunct)
+- Find Wellness
+- findtechjobs.io (Defunct)
+- FishingGear.com
+- `Fit2B Studio <https://fit2b.us>`__
+- FitCause
+- FitDeck
+- Flat
+- Fleet
+- `Flex Axion <https://flexaxion.com>`__
+- Fling
+- Fling Soft (Defunct)
+- FlipFor.Us (Defunct)
+- Floragenex
+- Flowmind
+- `FMYI <https://www.grouptrail.com>`__
+- FOMO Sonar
+- `Foodgeeks <https://foodgeeks.com>`__
+- `Foodi Menus <https://www.foodi-menus.com>`__
+- Foot in the Door (Defunct)
+- `Fordje <https://www.fordje.com>`__
+- forEach
+- Forkfly
+- Fourio (Exited)
+- FoxFace Systems (Defunct)
+- Foxing
+- Frappr (Exited)
+- `Fresh Hop Finder <https://freshhopfinder.com>`__
+- FriendsCall.Me (Exited)
+- `Fuelly <https://www.fuelly.com>`__
+- `The Fullbright Company <https://fullbrig.ht>`__
+- FUNDA
+- FunnelBox
+- FXserve
+- GadgetTrak (Defunct)
+- `Galois <https://www.galois.com>`__
+- Gay Awakening Coffee
+- Generous
+- `Genie <https://www.genie.gg>`__
+- Geoloqi (Exited)
+- Geomena (Defunct)
+- GeoPalz (Defunct)
+- GEO'Supp
+- Get Gathered (Defunct)
+- GetListed (Exited)
+- `GetWith <https://www.getwith.app>`__ (Defunct)
+- Giftango (Exited)
+- gigapan
+- `GlideCycle <https://glidecycle.com>`__
+- Glider (Exited)
+- Gling (Defunct)
+- gliph
+- globesherpa.com (Exited)
+- Go 2 Network
+- `Goal 300 <https://goal300.earth>`__
+- Goalden Hour
+- Goboz (Defunct)
+- Golf Clubs
+- Gone Raw (Defunct)
+- Good Works Now (Defunct)
+- GoRecess (Defunct)
+- GoSeeTell (Defunct)
+- Gradetree
+- `Gramfeed <http://www.gramfeed.com>`__
+- Graph Alchemist
+- GreenRenter (Defunct)
+- Grey Duck Ice Cream
+- GridVid.Me (Defunct)
+- Grublits
+- Gruntworks
+- Guru Signal (Defunct)
+- Gymbo
+- Hallspot
+- `Haystack Robotics <https://haystackrobotics.com>`__
+- HealthSaaS
+- `The Hemp Collect <https://thehempcollect.com>`__
+- Here, File File! (Defunct)
+- hideNtweet (Defunct)
+- HighFive (Defunct)
+- HILOS
+- Hintme
+- `HiringThing <https://www.hiringthing.com>`__ (Exited)
+- `Homeschool Snowboarding <http://homeschoolsnowboarding.com>`__ (Defunct)
+- House Happy
+- Hubbub Health
+- Hueya
+- HulaHub (Defunct)
+- Hyperlayer
+- I Need to Read This (Defunct)
+- IceCondor (Defunct)
+- Icon Rainbow (Defunct)
+- IDP Solutions (Defunct)
+- iFlipd
+- `Iggy <https://www.askiggy.com>`__
+- Imagars
+- Imaginot
+- Imindi (Defunct)
+- `Immunocombinex <https://immunocombinex.com>`__
+- IncitED
+- Incredible
+- Indie Vinos (Defunct)
+- Infinity Softworks
+- ingridsolutions.com
+- `In-It <https://in-it.com>`__
+- Innerverse
+- Insidr
+- Insitu (Exited)
+- InstantAction (Defunct)
+- `Instrument <https://www.instrument.com>`__
+- `Intrinsic Shaving <https://www.intrinsicshaving.com>`__
+- IOTAS (Exited)
+- iovation (Exited)
+- iPhorest (Defunct)
+- Iterasi (Defunct)
+- Jama
+- Janrain (Exited)
+- Jive
+- JourneyGym
+- JumperCut
+- Jyte (Exited)
+- Kannact
+- Kavi Corporation (Exited)
+- `Keen <https://www.keenfootwear.com>`__
+- Kelly's Jelly
+- Khalsa Salsa
+- Kickball
+- Kimera
+- KnitMap
+- Koffeebot
+- Kokeena
+- Konectab
+- Kudough
+- LanguageTwin
+- `Last Night of Winter <https://lastnightofwinter.com>`__
+- Launch to Five (Defunct)
+- Launcher.io
+- LaunchSide (Defunct)
+- `Leif List <https://www.leiflist.com>`__
+- Lemonvite
+- LetsEat.at (Defunct)
+- Lexcycle (Exited)
+- `Lichen + Leaf <https://www.lichenleaf.com>`__
+- Life Grant (Defunct)
+- Lightfleet (Defunct)
+- Lighthouse
+- `Linen <https://linen.ai>`__
+- Little Bird (Exited)
+- Livestock Framing
+- LivFly (Defunct)
+- Local Plate (Defunct)
+- Local Signal (Defunct)
+- `Looptworks <https://looptworks.com>`__
+- `Love Preferred Coffee Co <https://lovepreferredcoffee.com>`__
+- LucentPDX
+- lucid energy
+- `Lucid Meetings <https://www.lucidmeetings.com>`__
+- Lucidium (Defunct)
+- Lucky Sort (Exited)
+- LUME
+- `Lumen Learning <https://lumenlearning.com>`__
+- Lumeno.us (Defunct)
+- Lumiro
+- lumous
+- LUNARR (Defunct)
+- `Luxefly Basecamp <https://luxeflybasecamp.com>`__
+- Lytics (Exited)
+- `Ma Wovens <https://ma-wovens.com>`__ (Defunct)
+- Made
+- `The Magic Highlighter <https://themagichighlighter.com>`__
+- Mailr.io
+- MammothHR
+- Manage My Co-op (Exited)
+- Mapdango (Defunct)
+- `Maple XO <https://maplexo.com>`__
+- Marie Ernst (Defunct)
+- MathLeap
+- Maurerville
+- MDiTV (Defunct)
+- Measureful (Exited)
+- `Mebot.ai <https://www.mebot.ai>`__
+- menuish
+- Meridian (Exited)
+- MineCRM
+- Minetta Brook
+- MioWorks (Defunct)
+- `Mirador Financial <https://miradorfin.com>`__ (Exited)
+- Mirror Realms
+- `Mirye Software Publishing <https://www.mirye.net>`__
+- Mitu
+- MobileRQ (Exited)
+- `Mobilitus <https://mobilitus.com>`__
+- Mobspot (Defunct)
+- Molecule Synth
+- MomHub (Defunct)
+- MoPIX (Defunct)
+- Morebots (Defunct)
+- Morph Labs (Defunct)
+- `Motorized Precision <https://www.motorizedprecision.com>`__
+- Mountain Machine Games
+- Mozilla
+- M-Six (Defunct)
+- Mugasha (Defunct)
+- Muut
+- My Fit Check (Defunct)
+- My Street Grocery (Exited)
+- My World News
+- MyOpenID (Defunct)
+- MyReplayLive (Defunct)
+- Native Storytelling (Defunct)
+- `NebuClear MD <https://nebuclear.com>`__
+- Nebul.us (Defunct)
+- `Needltail <https://needltail.com>`__
+- NetworthIQ (Exited)
+- `New Relic <https://newrelic.com>`__ (Exited)
+- Newsti.ps (Defunct)
+- Newsvetter (Defunct)
+- `nexTC <https://www.nextcmaterials.com>`__ (Exited)
+- NextStep.io (Defunct)
+- `Night & Day Studios <http://www.nightandday.com>`__
+- `nLIGHT <https://www.nlight.net>`__ (Exited)
+- NoAppFee
+- Nodify
+- `Nombolo <https://nombolo.com>`__
+- Notion (Exited)
+- Nourish Pops (Defunct)
+- Nouvola
+- Nozzl Media (Defunct)
+- `NurseGrid <https://nursegrid.com>`__ (Exited)
+- Object Theory (Exited)
+- `OffScript <https://www.offscript.app>`__
+- OMG Friends (Defunct)
+- `Omorpho <https://omorpho.com>`__
+- On the plates
+- OnTheGo Platforms (Exited)
+- Ontier (Exited)
+- Opal Labs
+- `OpenSesame <https://www.opensesame.com>`__
+- OpenSourcery (Exited)
+- Optical Specialists (Defunct)
+- Orchestra Software (Exited)
+- Orchestrate (Exited)
+- OsoEco (Defunct)
+- `Our Place <https://www.ourplace.community>`__
+- Outdoor Project (Exited)
+- Paasenger
+- PackDen
+- Pagatim (Defunct)
+- `Paleo Plan <https://www.paleoplan.com>`__ (Exited)
+- Panels (Defunct)
+- Panic
+- `Panthalassa <https://panthalassa.com>`__
+- Park it (Defunct)
+- ParlorGig
+- `Parra Wine Co. <https://www.parrawineco.com>`__
+- `Paydici <https://paydici.com>`__ (Exited)
+- `PayRange <https://payrange.com>`__ (Exited)
+- Pee World VR
+- Peeka
+- People Data Labs
+- Perceivit
+- Perfect
+- Period Petty (Defunct)
+- Perka (Exited)
+- `Permeta <https://www.permeta.ai>`__
+- Permetia Envirotech
+- Pheedo (Defunct)
+- Pheedyou (Defunct)
+- `Phosio Corporation <https://www.phosio.com>`__
+- Physician Relocation Specialists
+- Picktastic (Defunct)
+- Piggybank (Defunct)
+- Pillsy
+- Pincushion (Defunct)
+- Pinpoint Bookmarking (Defunct)
+- pivotplanet (Defunct)
+- Pixetell (Exited)
+- `Planet Argon <https://www.planetargon.com>`__
+- Platial (Defunct)
+- Player 01
+- Playmunity
+- Plexus Engine (Defunct)
+- Plunk (Defunct)
+- Poached
+- Pocket Bounty (Defunct)
+- `Polk Apothecary <https://polkapothecary.com>`__
+- `Portland Bee Balm <https://portlandbeebalm.com>`__
+- Portland Small Business (Defunct)
+- PortlandLabs
+- Portland's Own
+- `Portwiture <https://portwiture.com>`__
+- `Positron Charging <https://positroncharging.com>`__
+- Postano (Exited)
+- `Prelude Early Learning <https://preludeearlylearning.com>`__
+- PressVI
+- PrestoBox
+- Pretendasaurus (Defunct)
+- Price Guide
+- `Prolifiq Software <https://www.prolifiq.com>`__
+- `Provata Health <http://www.provatahealth.com>`__ (Exited)
+- `Public Market <https://publicmarket.io>`__
+- Pulse Health
+- `Puppet <https://www.puppet.com>`__ (Exited)
+- Queen Bee Creations (Defunct)
+- `Quickish <https://quickish.website>`__
+- `QuickReader <https://www.quickreader.net>`__
+- `Quilld <https://quilld.ai>`__
+- Quiply
+- Radish Underground (Defunct)
+- `RAFT Syrups <https://raftsyrups.com>`__
+- Rainbow Technology
+- RainMaker
+- `RallyCause <https://rallycause.com>`__
+- Rap Grid
+- `React.tv <https://react.tv>`__
+- RecBob
+- ReelDx
+- Reflect (Exited)
+- `Refresh Media <https://refreshmedia.com>`__
+- Regal Dreamzzz
+- `Reimbi <https://reimbi.com>`__
+- `ReliaSystems <https://relia-systems.com>`__
+- Rera Health
+- Return Guru (Defunct)
+- Revelation
+- Revisu (Defunct)
+- Rezella
+- Rezzi
+- `RFPIO <https://www.responsive.io>`__
+- The R-Group
+- Ribbn
+- `Ride Report <https://www.ridereport.com>`__ (Exited)
+- `Rigado <https://www.rigado.com>`__
+- `RioGood <https://www.riogood.com>`__
+- RipFog (Exited)
+- Rising Tide Innovations
+- Ritual Glaze
+- `Riviera Build <https://rivierabuild.com>`__
+- `RNA Networks <https://rnanetworks.com>`__ (Exited)
+- Roaster Tools
+- Rock Show (Defunct)
+- `Roxxem <https://www.roxxem.com>`__
+- Rule42
+- Rumblefish (Defunct)
+- Sabrix (Exited)
+- Salemarkd
+- SavorSearch
+- `Scamp <https://www.scamp.club>`__
+- Scoreboard Invoicing
+- Scratchit
+- `Scribble Tone <https://www.scribbletone.com>`__
+- `Seamus Golf <https://www.seamusgolf.com>`__
+- Second Porch (Exited)
+- The Secret Book Club
+- SecuriDOT
+- SEED
+- Selfpubd
+- Sell Simply (Defunct)
+- Sellvana
+- SendSmart
+- Sensi Graves Bikinis
+- SERPs
+- Shopaddict
+- ShopAddikt
+- ShopIgniter (Exited)
+- ShopMyPins (Defunct)
+- ShopTender
+- Showdango (Defunct)
+- Showkicker
+- Showyou (Exited)
+- Shurky Jurky
+- `Sides <https://www.sidesarchive.com>`__
+- Sightbox (Exited)
+- Signalfy
+- Simler (Defunct)
+- Simple (Exited)
+- Simple Emotion
+- Simplifilm
+- Sincerely Truman
+- Site9 (Defunct)
+- Sketch.io
+- SkyLedger (Defunct)
+- Skyward (Exited)
+- sleepninja games
+- Small Society (Exited)
+- Small World News
+- Smart Mocha (Defunct)
+- Snowledge
+- Snowy Evening
+- SocialBlend
+- Sohr Performance (Defunct)
+- `Sona <https://meetsona.ai>`__
+- SpaceView (Exited)
+- Sphaera Solutions
+- `SpiritWorks Software <https://productivity-software.com>`__
+- Spkrly (Defunct)
+- Splash
+- Splashcast (Defunct)
+- `Spork Bytes <https://www.sporkbytes.com>`__
+- `Sport Source <https://sport-source.com>`__
+- Sports Database
+- Spot Metrix (Defunct)
+- spotsi (Defunct)
+- `Sprintly <http://sprint.ly>`__ (Exited)
+- Sprout At Work
+- Squash Reports
+- StackPath (Defunct)
+- Staffing Robot
+- `Stageworks <https://stageworks.com>`__
+- Stand In (Defunct)
+- Startup River (Defunct)
+- StatDragon (Defunct)
+- Stayhound (Defunct)
+- Stepchange Group
+- Stikkit (Defunct)
+- Storycode (Defunct)
+- Stream PDX
+- `Studson <https://studson.com>`__
+- Stumptown Game Machine (Exited)
+- `Sturdy <https://www.sturdy.ai>`__
+- Subatomic Studios
+- Subfund (Defunct)
+- Sublime Learning
+- Subscription Tools
+- SurveyMonkey
+- `Swarf <https://swarf.app>`__
+- SwellPath
+- Switchboard (Exited)
+- Syndical
+- TableHero
+- TablesUp (Defunct)
+- tagal.us (Defunct)
+- Tally
+- Taplister (Defunct)
+- tastymate (Defunct)
+- `Tau Science Corporation <http://tauscience.com>`__
+- Teak
+- teamhively.com
+- `TeamSnap <https://www.teamsnap.com>`__
+- Tell it in 10 (Defunct)
+- `Tellagence <https://tellagence.ai>`__
+- Tender
+- TheAVproject
+- Theme Dragon (Defunct)
+- Thetus
+- `TickCheck <https://www.tickcheck.us>`__
+- Tindie (Exited)
+- Tiny Creative (Defunct)
+- Tique Box (Defunct)
+- TIXIE
+- `TKG Security <https://www.tkg-security.com>`__
+- Together Underground
+- Torq
+- Torque Powered
+- Totem
+- `trakt <https://trakt.tv>`__
+- Trapit (Exited)
+- TreasuRecycle (Defunct)
+- Treasurelicious (Defunct)
+- `Treehouse <https://teamtreehouse.com>`__ (Defunct)
+- TrekDek (Defunct)
+- TriSano (Defunct)
+- Trisef Book
+- Truyu
+- Tubaloo
+- Tweetpeek (Defunct)
+- Twistlock (Exited)
+- `Twitalyzer <http://www.twitalyzer.com>`__
+- TwitterThreads (Defunct)
+- `Tyfone <https://tyfone.com>`__
+- Uncorked Studios (Exited)
+- Uprinta
+- UpSight Security (Exited)
+- Upstart Labs (Defunct)
+- Urban Airship
+- Urban Drinks (Defunct)
+- `Utensile <https://www.utensile.com>`__
+- Vadio (Defunct)
+- `Valaurum <https://valaurum.com>`__
+- Validated (Exited)
+- Vault (Exited)
+- Veggie Trader (Defunct)
+- Velocis
+- Velomacchi
+- VendNext
+- VendScreen (Exited)
+- VentureMash (Defunct)
+- Version Tracker (Exited)
+- Vets First Choice
+- `Vexil Systems <https://vexilsystems.com>`__
+- Viddiyo
+- `VillaFact <https://villafact.com>`__
+- Vizify (Exited)
+- Vizme (Defunct)
+- `Vobo <https://vobo.com>`__
+- Vocal Nation (Defunct)
+- VodPod
+- VoicePass Technology
+- `Vooks <https://www.vooks.com>`__
+- `Vota <https://vota.app>`__
+- VRN Jobs
+- `Vuetastic Jerky <https://vuetasticjerky.com>`__
+- Walker Tracker (Exited)
+- WbSrch
+- `Webtrends <https://www.webtrends.com>`__ (Exited)
+- WedBrilliant
+- WeMakePDX
+- WeoGeo (Defunct)
+- What's Crowded
+- `Wicked Quick <https://www.wickedquick.com>`__
+- wifiPDX
+- `Wikisway <https://wikisway.com>`__
+- WILD
+- `WILDFANG <https://www.wildfang.com>`__
+- wired.MD (Exited)
+- Womply
+- Wordspreadz (Defunct)
+- Workfrom
+- Works Electric
+- WorldState
+- `Wyrl <https://wyrl.io>`__
+- XOBXOB (Defunct)
+- Yellow Scope
+- Yorkshire Interactive
+- YottaByte Group (Defunct)
+- yourbrandlivecom
+- YourList (Defunct)
+- Zapproved (Exited)
+- ZAPS Technologies (Defunct)
+- Zat (Defunct)
+- `Zembula <https://www.zembula.com>`__
+- Zeppidy
+- `ZiPede <http://zipede.com>`__
+- `Zippin Bio <https://www.zippinbio.com>`__
+- Zloop (Defunct)
+- Zoofaroo
+- ZOOM+
+- ZoomInfo (Exited)
+- Zooza
