@@ -101,7 +101,7 @@ Most of these companies have been covered on Silicon Florist (https://siliconflo
 - `Capfora AI <https://capfora.ai>`__
 - CardCraft
 - Cardsmith
-- `CareCost Estimate <https://carecostestimate.com>`__
+- CareCost <https://carecostestimate.com>`__
 - Carevoyance (Exited)
 - CartoSoft (Defunct)
 - Cascadia Games
