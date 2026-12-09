@@ -23,6 +23,7 @@ Active
 - `Barrel Bound <https://barrelbound.com>`__
 - `Bayani Designs <https://www.bayanidesigns.com>`__
 - `beeminder <https://www.beeminder.com>`__
+- `Befunky <https://www.befunky.com>`__
 - `BEHCA <https://behca.com>`__
 - `Beyond Pulse <https://beyondpulse.com>`__
 - `BladeRunner Energy <https://www.bladerunnerenergy.com>`__
@@ -224,7 +225,6 @@ Inactive
 - Bac'n (Exited)
 - Ballroom
 - Bass Masta (Exited)
-- Befunky
 - Betabook
 - BetaTrek
 - Bigdaa
