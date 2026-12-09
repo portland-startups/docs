@@ -12,6 +12,7 @@ Active
 - `A Kids Company About <https://akidsco.com>`__ (formerly A Kids Book About)
 - `Agilyx <https://www.agilyx.com>`__
 - `Airbrx <https://airbrx.ai>`__
+- `Airship <https://www.airship.com>`__ (formerly Urban Airship)
 - `AlignICP <https://www.alignicp.com>`__
 - `Allegory Studios <https://allegory.world>`__
 - `Amplified Wireless Solutions <https://amplifiedwirelesssolutions.com>`__
@@ -201,7 +202,6 @@ Inactive
 - Active Reload (Defunct)
 - Adherial
 - Advanced Inquiry Systems (Defunct)
-- Airship (formerly Urban Airship)
 - Alder (Defunct)
 - AllGo
 - Alma
