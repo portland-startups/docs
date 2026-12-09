@@ -9,7 +9,7 @@ Active
 ------
 
 - `360 Sierra <https://www.360sierra.com>`__
-- `A Kids Company About <https://akidsco.com>`__ (formerly A Kids Book About)
+- `A Kids Co <https://akidsco.com>`__ (formerly A Kids Book About)
 - `Agilyx <https://www.agilyx.com>`__
 - `Airbrx <https://airbrx.ai>`__
 - `Airship <https://www.airship.com>`__ (formerly Urban Airship)
