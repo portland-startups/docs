@@ -457,7 +457,7 @@ Inactive
 - iPhorest (Defunct)
 - Iterasi (Defunct)
 - itOS
-- Jama
+- Jama Software (Exited)
 - Janrain (Exited)
 - Jive (Exited)
 - JourneyGym
