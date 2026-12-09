@@ -356,6 +356,7 @@ Most of these companies have been covered on Silicon Florist (https://siliconflo
 - Little Bird (Exited)
 - Livestock Framing
 - LivFly (Defunct)
+- `LLM Rank <https://llmrank.fyi>`__
 - Local Plate (Defunct)
 - Local Signal (Defunct)
 - `Looptworks <https://looptworks.com>`__
