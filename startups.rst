@@ -26,6 +26,7 @@ Active
 - `Befunky <https://www.befunky.com>`__
 - `BEHCA <https://behca.com>`__
 - `Beyond Pulse <https://beyondpulse.com>`__
+- `BikePortland <https://bikeportland.org>`__
 - `BladeRunner Energy <https://www.bladerunnerenergy.com>`__
 - `Bluem Nursing <https://www.bluemnursing.com>`__
 - `Bobafy <https://foodomatics.com>`__
@@ -228,7 +229,6 @@ Inactive
 - Betabook
 - BetaTrek
 - Bigdaa
-- BikePortland
 - Bilingualhire
 - Binster
 - BioAlgene (Defunct)
