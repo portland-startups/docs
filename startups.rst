@@ -190,6 +190,7 @@ Most of these companies have been covered on Silicon Florist (https://siliconflo
 - Elemental (Exited)
 - `Elevation Lab <https://www.elevationlab.com>`__
 - Eleven
+- `Elkhorn Products <https://elkhornproducts.com>`__
 - `Ella Dean <https://elladean.com>`__
 - Elli
 - EllisLab
