@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,078 (509 active, 165 exited, 404 defunct)
+**Current company count:** 1,081 (507 active, 167 exited, 407 defunct)
 
 Active
 ------
@@ -15,7 +15,6 @@ Active
 - `Accumulus <https://accumulus.com/>`__
 - `Action Sprout <https://actionsprout.com>`__
 - `Act-On Software <https://act-on.com>`__
-- `Agility Robotics <https://agilityrobotics.com>`__
 - `AheadComputing <https://www.aheadcomputing.com>`__
 - `AI Strike <https://aistrike.com>`__
 - `Airbrx <https://airbrx.ai>`__
@@ -65,11 +64,9 @@ Active
 - `Boots n All <https://www.bootsnall.com/>`__
 - `Boulder Care <https://www.boulder.care>`__
 - `Brandlive <https://www.brandlive.com>`__
-- `Brave Care <https://bravecare.com>`__
 - `BreezyFile <https://www.breezyfile.com>`__
 - `The Brigade <https://thisisthebrigade.com/>`__
 - `BuzzCutt <https://www.buzzcutt.co>`__
-- `C1 <https://www.c1.ai>`__
 - `Caliko <https://caliko.io>`__
 - `CampsEZ <https://campsez.com>`__
 - `Candid Retail <https://candidwholesale.com/>`__
@@ -152,7 +149,6 @@ Active
 - `Empyrean Defense <https://empyreandefense.com>`__
 - `Encypher <https://encypher.com/>`__
 - `Enduring Planet <https://enduringplanet.com>`__
-- `Energy Storage Systems <https://essinc.com/>`__
 - `EnergyRM <https://energyrm.com>`__
 - `enrops <https://getenrops.com>`__
 - `entp <http://entp.com>`__
@@ -192,7 +188,6 @@ Active
 - `Gabbi <https://www.begabbi.com>`__
 - `Galois <https://www.galois.com>`__
 - `Gear Up Sports <https://gearupwithus.com>`__
-- `Genie <https://www.genie.gg>`__
 - `GigaPan Systems <http://www.gigapansystems.com>`__
 - `GlideCycle <https://glidecycle.com>`__
 - `Goal 300 <https://goal300.earth>`__
@@ -201,6 +196,7 @@ Active
 - `Goumi <https://goumikids.com>`__
 - `Gramfeed <http://www.gramfeed.com>`__
 - `Graze <https://www.graze.social>`__
+- `GridStor <https://gridstor.com>`__
 - `GrowthPlug <https://growthplug.com>`__
 - `Handful <https://handful.com>`__
 - `Harmonee AI <https://harmonee.ai>`__
@@ -379,7 +375,6 @@ Active
 - `Rewire Neuro <https://rewire.ai>`__
 - `RFPio <https://www.responsive.io>`__
 - `Ribbn <https://www.ribbn.ai/>`__
-- `Rides <https://rides.co/>`__
 - `Rigado <https://www.rigado.com>`__
 - `Rill Social <https://www.rillsocial.com/>`__
 - `RioGood <https://www.riogood.com>`__
@@ -413,13 +408,16 @@ Active
 - `Sides <https://www.sidesarchive.com>`__
 - `Sightglass <https://www.usesightglass.com>`__
 - `Signalfy <https://signalfy.app/>`__
+- `Sila <https://www.silamoney.com>`__
 - `Simplifilm <https://simplifilm.com/>`__
 - `Sixty AI <https://sixty.ai/>`__ (formerly FasterBetter)
 - `Sizzle <https://sizzle.gg>`__
 - `Skaut Coffee <https://skautcoffeeroasters.com/>`__
 - `Sketch.io <https://sketch.io/>`__
+- `SkyPoint <https://skypoint.ai>`__
 - `Slumberkins <https://slumberkins.com/>`__
 - `Small World News <https://smallworldnews.tv/>`__
+- `Smarsh <https://www.smarsh.com>`__
 - `SokoLife <https://sokolife.com>`__
 - `Soma Games <https://www.somagames.com>`__
 - `Somos <https://www.somosxr.com>`__
@@ -525,6 +523,7 @@ Exited
 
 - `4-tell.com <https://4-tell.com>`__
 - Absci
+- Agility Robotics (public, Nasdaq: AGLT, 2026) 🦄
 - Agilyx (public, Euronext Oslo)
 - Amplify Interactive
 - AppFog
@@ -536,6 +535,7 @@ Exited
 - Brainium Studios (acquired by PLAYSTUDIOS)
 - Bright.md
 - BrowserMob
+- C1 (formerly ConductorOne; acquired by Workday, 2026)
 - CarePayment
 - Carevoyance
 - Cascadia.fm
@@ -547,7 +547,7 @@ Exited
 - Circle Media (acquired by Aura)
 - ClearAccess
 - ClearEdge Power
-- Cloudability
+- Cloudability (acquired by Apptio)
 - `The Clymb <https://theclymb.com>`__
 - Code Scouts
 - COLOURlovers
@@ -559,14 +559,14 @@ Exited
 - Critical Path Software
 - Crowd Factory
 - CSG Pro
-- DeepSurface
+- DeepSurface (acquired by AttackIQ, 2025)
 - Deviceflow
 - `dot dot dash <https://dotdotdash.com>`__ (formerly Stublisher)
 - EasyHome
 - Ecobadlandz
 - Elemental
 - EllisLab
-- ESS Inc
+- ESS Inc (formerly Energy Storage Systems)
 - Expensify
 - Extensis
 - Factor.io
@@ -587,7 +587,7 @@ Exited
 - Insitu
 - IOTAS
 - Iovation
-- Jama Software 🦄
+- Jama Software (acquired by Francisco Partners, 2024) 🦄
 - Janrain
 - Jive
 - Juno
@@ -659,7 +659,7 @@ Exited
 - SweetSpot
 - SwellPath
 - Switchboard
-- SynPlexity
+- SynPlexity (acquired by Azenta, 2026)
 - taplister
 - Thetus
 - tindie.com
@@ -725,6 +725,7 @@ Defunct
 - Book Supply Co
 - Box Populi
 - Bproud
+- Brave Care
 - Brickstr
 - Bright Neighbor
 - Brightwork
@@ -810,6 +811,7 @@ Defunct
 - GadgetTrak
 - Gay Awakening Coffee
 - Generous
+- Genie
 - Geomena
 - GeoPalz
 - GEO'Supp
@@ -983,6 +985,7 @@ Defunct
 - Rezella
 - Rezzi
 - The R-Group
+- Rides
 - Rising Tide Innovations
 - Rock Show
 - Rocket Lift
