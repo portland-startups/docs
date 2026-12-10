@@ -470,6 +470,7 @@ Active
 - `Tvavium <https://tvavium.ai>`__
 - `Twitalyzer <http://www.twitalyzer.com>`__
 - `Tyfone <https://tyfone.com>`__
+- `Unosquare <https://www.unosquare.com>`__
 - `Upsight AI <https://upsight.ai>`__
 - `UrbanForm <https://www.urbanform.us>`__
 - `Utensile <https://www.utensile.com>`__
@@ -596,6 +597,7 @@ Exited
 - My Street Grocery
 - NetworthIQ
 - `New Relic <https://newrelic.com>`__
+- Next Reason
 - `nexTC <https://www.nextcmaterials.com>`__
 - `nLIGHT <https://www.nlight.net>`__
 - Notion
