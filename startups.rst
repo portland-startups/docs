@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,077 (508 active, 165 exited, 404 defunct)
+**Current company count:** 1,078 (509 active, 165 exited, 404 defunct)
 
 Active
 ------
@@ -444,6 +444,7 @@ Active
 - `Suggestion Ox <https://suggestionox.com>`__
 - `SupraSensor Technologies <http://www.suprasensor.com>`__
 - `Surge Motion <https://www.surgemotion.bio>`__
+- `Swa Technology <https://swa-ai.com>`__
 - `Swarf <https://swarf.app>`__
 - `Syndical <https://syndical.com/>`__
 - `Tactic <https://gettactic.com>`__
