@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,081 (507 active, 167 exited, 407 defunct)
+**Current company count:** 1,082 (508 active, 167 exited, 407 defunct)
 
 Active
 ------
@@ -348,6 +348,7 @@ Active
 - `Premisys <https://premisys.ai>`__
 - `Prestavi <https://prestavi.com/>`__
 - `Prolifiq Software <https://www.prolifiq.com>`__
+- `Prophetic Software <https://www.propheticsoftware.ai>`__
 - `Provenance Chain Network <https://www.theprovenancechain.com>`__
 - `Proxylity <https://www.proxylity.com>`__
 - `Public Market <https://publicmarket.io>`__
