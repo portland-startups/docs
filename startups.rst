@@ -5,6 +5,8 @@ This is an admittedly imperfect list of Portland startups. But it's a start. Ple
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. Know a company under Defunct that's still going? Add its home page and move it up to Active.
 
+**Current company count:** 1,065 (505 active, 158 exited, 402 defunct)
+
 Active
 ------
 
