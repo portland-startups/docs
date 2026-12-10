@@ -408,6 +408,7 @@ Exited
 - `Puppet <https://www.puppet.com>`__
 - Reclaim AI
 - Reflect
+- Reportedly
 - `Ride Report <https://www.ridereport.com>`__
 - RipFog
 - Ritual Glaze
@@ -433,6 +434,7 @@ Exited
 - tindie.com
 - Trapit
 - Twistlock
+- twurl
 - Uncorked Studios (formerly Gorlochs)
 - Upsight Security
 - Vacasa
@@ -629,6 +631,7 @@ Defunct
 - Koffeebot
 - Konectab
 - Kudough
+- Kumquat
 - LanguageTwin
 - Launch to Five
 - Launcher.io
