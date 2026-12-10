@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,128 (553 active, 168 exited, 407 defunct)
+**Current company count:** 1,129 (554 active, 168 exited, 407 defunct)
 
 Active
 ------
@@ -277,6 +277,7 @@ Active
 - `Love Preferred Coffee Co <https://lovepreferredcoffee.com>`__
 - `LucentPDX <https://lucentpdx.com/>`__
 - `Lucid Meetings <https://www.lucidmeetings.com>`__
+- `Lucky and Loyal <https://luckyandloyal.com>`__
 - `LUME <https://www.lumehome.com/>`__
 - `Lumen Learning <https://lumenlearning.com>`__
 - `Lumencor <https://lumencor.com>`__
