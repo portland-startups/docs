@@ -11,17 +11,24 @@ Active
 - `360 Sierra <https://www.360sierra.com>`__
 - `A Kids Co <https://akidsco.com>`__ (formerly A Kids Book About)
 - `Accumulus <https://accumulus.com/>`__
+- `Agility Robotics <https://agilityrobotics.com>`__
 - `Agilyx <https://www.agilyx.com>`__
+- `AheadComputing <https://www.aheadcomputing.com>`__
 - `Airbrx <https://airbrx.ai>`__
 - `Airship <https://www.airship.com>`__ (formerly Urban Airship)
+- `Aisles <https://aisles.app>`__
+- `Aktiv <https://getaktiv.org>`__
 - `AlignICP <https://www.alignicp.com>`__
 - `Allegory Studios <https://allegory.world>`__
 - `AllGo <https://canweallgo.com/>`__
 - `Alma <https://www.getalma.com/>`__
 - `Amplified Wireless Solutions <https://amplifiedwirelesssolutions.com>`__
 - `Amused Now <https://amusednow.com/>`__
+- `Anitian <https://www.anitian.com>`__
 - `Antfly <https://www.antfly.io/>`__
 - `Appointlet <https://www.appointlet.com>`__
+- `AscendArc <https://ascendarc.com>`__
+- `AskNicely <https://www.asknicely.com>`__
 - `Assistiv Labs <https://assistivlabs.com/>`__
 - `Athletemob <https://assistivlabs.com/>`__
 - `August and Wonder <https://augustwonder.com>`__
@@ -34,12 +41,16 @@ Active
 - `BEHCA <https://behca.com>`__
 - `BetaTrek <https://betatrek.wordpress.com/>`__
 - `Beyond Pulse <https://beyondpulse.com>`__
+- `Bigleaf Networks <https://www.bigleaf.net>`__
 - `BikePortland <https://bikeportland.org>`__
+- `Biomotum <https://www.biomotum.com>`__
+- `Birch Biosciences <https://www.birchbiosciences.com>`__
 - `Black Earth United <https://blackearthunited.com/>`__
 - `BladeRunner Energy <https://www.bladerunnerenergy.com>`__
 - `BlitzMetrics <https://blitzmetrics.com/>`__
 - `Bluem Nursing <https://www.bluemnursing.com>`__
 - `Bobafy <https://foodomatics.com>`__
+- `Bold Reuse <https://boldreuse.com>`__
 - `Boots n All <https://www.bootsnall.com/>`__
 - `Boulder Care <https://www.boulder.care>`__
 - `Brainium Studios <https://brainium.com>`__
@@ -51,9 +62,11 @@ Active
 - `Caliko <https://caliko.io>`__
 - `CampsEZ <https://campsez.com>`__
 - `Candid Retail <https://candidwholesale.com/>`__
+- `Canopii <https://canopii.us>`__
 - `Capfora AI <https://capfora.ai>`__
 - `Cardsmith <https://cardsmith.co/portland/>`__
 - `CareCost Estimate <https://carecostestimate.com>`__
+- `Carry <https://www.thecarryapp.com>`__
 - `Case of Bass <https://caseofbass.com>`__
 - `CD Baby <https://cdbaby.com>`__
 - `Celly <http://cel.ly>`__
@@ -63,6 +76,8 @@ Active
 - `Circle Media <https://meetcircle.com/>`__
 - `CiteAds <https://citeads.wordpress.com/>`__
 - `CiviData <https://cividata.com>`__
+- `ClassHero <https://classhero.com>`__
+- `Clean Haus <https://clean.haus>`__
 - `Clicky <https://clicky.com>`__
 - `CloudEngage <https://cloudengage.com>`__
 - `Cloudmanic Labs <https://cloudmanic.com>`__
@@ -72,6 +87,7 @@ Active
 - `Cohdoo <https://www.cohdoo.com>`__
 - `Cold Connect <https://cold-connect.com>`__
 - `comic-rocket.com <https://www.comic-rocket.com/>`__
+- `Community Energy Labs <https://communityenergylabs.com>`__
 - `Concrete5 <https://www.concretecms.com/>`__
 - `ControlBridge.AI <https://controlbridge.ai>`__
 - `Copatient <https://copatient.com>`__
@@ -83,13 +99,23 @@ Active
 - `Curiate <https://curiate.app>`__
 - `Customer.io <https://customer.io>`__
 - `D8TAOPS <https://www.d8taops.com>`__
+- `Daily Chela <https://dailychela.com>`__
+- `Dappled Tonic <https://www.dappledtonic.com>`__
+- `Dayo <https://www.dayo.co>`__
+- `De Las Mias <https://delasmias.com>`__
+- `Decisio <https://decisio.media>`__
 - `Decky <https://decky.ai>`__
+- `Depot <https://depot.dev>`__
+- `Dialsmith <https://www.dialsmith.com>`__
 - `Digital Trends <https://www.digitaltrends.com>`__
 - `Digs <https://digs.com/>`__
+- `Discogs <https://www.discogs.com>`__
+- `Disputed.ai <https://disputed.ai>`__
 - `Drawn Hungry <https://www.drawnhungry.com>`__
 - `Droneseed <https://www.mastreforest.com>`__
 - `Dronze <https://dronze.com>`__
 - `Dtocs <https://dtocs.com>`__
+- `Eclypsium <https://eclypsium.com>`__
 - `Ecozoom <https://ecozoom.myshopify.com/>`__
 - `Edison Gauss <http://www.edisongauss.com>`__
 - `Elevation Lab <https://www.elevationlab.com>`__
@@ -103,12 +129,14 @@ Active
 - `entp <http://entp.com>`__
 - `Entrellis <https://www.entrellis.com/>`__
 - `Epipheo <https://epipheo.com>`__
+- `Ether Form <https://etherform.com>`__
 - `EveryDeveloper <https://everydeveloper.com>`__
 - `Experitas <https://experitas.com>`__
 - `Exterro <https://www.exterro.com/>`__
 - `Fairly <https://www.fairly.com>`__
 - `Fan the Flame <https://fantheflame.app/>`__
 - `Fanlist <https://www.fanlist.com/>`__ (formerly PodInbox)
+- `Fanwagn <https://www.fanwagn.com>`__
 - `Fat Cupcake <https://fatcupcake.com/>`__
 - `Field Day <https://www.fieldday.com/>`__
 - `Finnegan the Dragon <https://finneganthedragon.com/>`__
@@ -126,19 +154,24 @@ Active
 - `Fuelly <https://www.fuelly.com>`__
 - `The Fullbright Company <https://fullbrig.ht>`__
 - `FunnelBox <https://funnelbox.com/>`__
+- `Gabbi <https://www.begabbi.com>`__
 - `Galois <https://www.galois.com>`__
+- `Gear Up Sports <https://gearupwithus.com>`__
 - `Genie <https://www.genie.gg>`__
 - `GlideCycle <https://glidecycle.com>`__
 - `Goal 300 <https://goal300.earth>`__
 - `Goalden Hour <https://goaldenhour.com/>`__
 - `Gramfeed <http://www.gramfeed.com>`__
+- `Graze <https://www.graze.social>`__
 - `Haystack Robotics <https://haystackrobotics.com>`__
 - `Heart & Hustle Productions <https://heartandhustleproductions.com/>`__
 - `The Hemp Collect <https://thehempcollect.com>`__
 - `HeyPros <https://heypros.com>`__
 - `HILOS <https://www.hilos.studio/>`__
+- `Honey Mama's <https://honeymamas.com>`__
 - `House Happy <https://househappy.com/>`__
 - `Hueya <https://www.hueyaconsulting.com/>`__
+- `Humankind Homes <https://www.humankindhomes.com>`__
 - `Hydrolix <https://hydrolix.io/>`__
 - `Hyperlayer <https://www.hyperlayer.com/>`__
 - `Icon <https://icon.com/>`__
@@ -156,8 +189,10 @@ Active
 - `Khalsa Salsa <https://www.facebook.com/khalsasalsa>`__
 - `Kickplan.com <https://www.kickplan.com/>`__
 - `Kimera <https://kimera.ai/>`__
+- `Knapsack <https://www.knapsack.cloud>`__
 - `Kokeena <https://www.kokeena.com/>`__
 - `Last Night of Winter <https://lastnightofwinter.com>`__
+- `LegitScript <https://www.legitscript.com>`__
 - `Leif List <https://www.leiflist.com>`__
 - `Lemonvite <https://www.lemonvite.com/>`__
 - `Lichen + Leaf <https://www.lichenleaf.com>`__
@@ -165,32 +200,43 @@ Active
 - `Livestock Framing <https://livestockframing.com/>`__
 - `LLM Rank <https://llmrank.fyi>`__
 - `Looptworks <https://looptworks.com>`__
+- `Lorica Technologies <https://loricatechnologies.com>`__
 - `Love Preferred Coffee Co <https://lovepreferredcoffee.com>`__
 - `LucentPDX <https://lucentpdx.com/>`__
 - `Lucid Meetings <https://www.lucidmeetings.com>`__
 - `LUME <https://www.lumehome.com/>`__
 - `Lumen Learning <https://lumenlearning.com>`__
+- `Lumencor <https://lumencor.com>`__
 - `lumous <https://lumousmedia.com/>`__
 - `Luna Insurance <https://joinluna.com>`__
 - `Luxefly Basecamp <https://luxeflybasecamp.com>`__
 - `The Magic Highlighter <https://themagichighlighter.com>`__
 - `Maple XO <https://maplexo.com>`__
 - `Mebot.ai <https://www.mebot.ai>`__
+- `medZERO <https://medzero.com>`__
+- `Mental Health Match <https://mentalhealthmatch.com>`__
 - `Mirye Software Publishing <https://www.mirye.net>`__
 - `mobilitus.com <https://mobilitus.com>`__
 - `Molecule Synth <https://moleculesynth.com/>`__
 - `Motorized Precision <https://www.motorizedprecision.com>`__
 - `Mozilla <https://www.mozilla.org/>`__
+- `Mueon <https://mueon.com>`__
 - `MyRadar <https://myradar.com/>`__
 - `NebuClear MD <https://nebuclear.com>`__
 - `Needltail <https://needltail.com>`__
+- `Neurosom <https://neurosom.com>`__
+- `Nexgarden <https://www.nexgarden.com>`__
 - `Night & Day Studios <http://www.nightandday.com>`__
 - `Nodify <https://nodify.io/>`__
 - `Nombolo <https://nombolo.com>`__
+- `OcoChem <https://ocochem.com>`__
 - `OffScript <https://www.offscript.app>`__
+- `OIDO <https://oidohear.com>`__
 - `Omorpho <https://omorpho.com>`__
 - `Opal Labs <https://workwithopal.com/>`__
 - `OpenSesame <https://www.opensesame.com>`__
+- `Orca <https://orca.security>`__
+- `Osprey cUAS <https://ospreycuas.com>`__
 - `Our Place <https://www.ourplace.community>`__
 - `Ourtifact <https://ourtifact.com/>`__
 - `Panic <https://panic.com/>`__
@@ -209,13 +255,17 @@ Active
 - `Playfic <https://playfic.com/>`__
 - `Poached <https://poached.com/>`__
 - `Polk Apothecary <https://polkapothecary.com>`__
+- `PortalSphere <https://www.portalsphere.io>`__
 - `Portland Bee Balm <https://portlandbeebalm.com>`__
 - `PortlandLabs <https://www.portlandlabs.com/>`__
 - `Portwiture <https://portwiture.com>`__
 - `Positron Charging <https://positroncharging.com>`__
+- `PowerLattice <https://www.powerlatticeinc.com>`__
+- `Preemadonna <https://preemadonna.com>`__
 - `Prelude Early Learning <https://preludeearlylearning.com>`__
 - `Prestavi <https://prestavi.com/>`__
 - `Prolifiq Software <https://www.prolifiq.com>`__
+- `Provenance Chain Network <https://www.theprovenancechain.com>`__
 - `Public Market <https://publicmarket.io>`__
 - `Pulse Health <https://pulsehealth.tech/>`__
 - `Quickish <https://quickish.website>`__
@@ -226,8 +276,10 @@ Active
 - `RAFT Syrups <https://raftsyrups.com>`__
 - `RallyCause <https://rallycause.com>`__
 - `Rap Grid <https://rapgrid.com/>`__
+- `Rapta <https://rapta.com>`__
 - `ReachTools.io <https://reachtools.io/>`__
 - `React.tv <https://react.tv>`__
+- `Read the Docs <https://readthedocs.org>`__
 - `RealWear <https://www.realwear.com/>`__
 - `ReelDx <https://www.reeldx.com/>`__
 - `Refresh Media <https://refreshmedia.com>`__
@@ -235,6 +287,8 @@ Active
 - `RelianceCM <https://reliancecm.com/>`__
 - `ReliaSystems <https://relia-systems.com>`__
 - `Reperio Health <https://www.reperiohealth.com/>`__
+- `Revyse <https://revyse.com>`__
+- `Rewire Neuro <https://rewire.ai>`__
 - `RFPio <https://www.responsive.io>`__
 - `Ribbn <https://www.ribbn.ai/>`__
 - `Rides <https://rides.co/>`__
@@ -244,16 +298,23 @@ Active
 - `Riviera Build <https://rivierabuild.com>`__
 - `Roaster Tools <https://www.roastertools.com/>`__
 - `Rock Paper Coin <https://rockpapercoin.com/>`__
+- `Rookie Road <https://www.rookieroad.com>`__
 - `Rose City Games <https://www.rosecitygames.com/>`__
 - `Roxxem <https://www.roxxem.com>`__
 - `Rule42 <https://rule42.com/>`__
+- `Rumpl <https://rumpl.com>`__
+- `Savorease <https://savorease.com>`__
 - `Scamp <https://www.scamp.club>`__
 - `Scribbletone <https://www.scribbletone.com>`__
 - `Seamus Golf <https://www.seamusgolf.com>`__
 - `SendSmart <https://www.sendsmart.com/>`__
 - `Sensi Graves Bikinis <https://www.sensigraves.com/>`__
+- `SentoClaw <https://sentoclaw.ai>`__
 - `serps.com <https://serps.com/>`__
+- `SheerId <https://www.sheerid.com>`__
+- `Shotsy <https://shotsyapp.com>`__
 - `Sides <https://www.sidesarchive.com>`__
+- `Sightglass <https://www.usesightglass.com>`__
 - `Signalfy <https://signalfy.app/>`__
 - `Simplifilm <https://simplifilm.com/>`__
 - `Sixty AI <https://sixty.ai/>`__ (formerly FasterBetter)
@@ -261,13 +322,20 @@ Active
 - `Sketch.io <https://sketch.io/>`__
 - `Slumberkins <https://slumberkins.com/>`__
 - `Small World News <https://smallworldnews.tv/>`__
+- `SokoLife <https://sokolife.com>`__
+- `Soma Games <https://www.somagames.com>`__
 - `Sona <https://meetsona.ai>`__
+- `SpecHub <https://spechub.app>`__
 - `SpiritWorks Software <https://productivity-software.com>`__
 - `Spork Bytes <https://www.sporkbytes.com>`__
 - `Sport Source <https://sport-source.com>`__
 - `Sprout At Work <https://sproutatwork.com/>`__
+- `SQWAD <https://www.sqwadhq.com>`__
 - `Stageworks <https://stageworks.com>`__
 - `StellarTickets.com <https://www.stellartickets.com/>`__
+- `Stiira <https://stiira.com>`__
+- `Stitch <https://stitchstudio.ai>`__
+- `StrateSea <https://stratesea.com>`__
 - `Studson <https://studson.com>`__
 - `Sturdy <https://www.sturdy.ai>`__
 - `Sublime Learning <https://sublimelms.com/>`__
@@ -282,18 +350,25 @@ Active
 - `TickCheck <https://www.tickcheck.us>`__
 - `TKG Security <https://www.tkg-security.com>`__
 - `TokenJam <https://tokenjam.dev/>`__
+- `Topsail <https://topsail.app>`__
 - `Torq <https://torq.io/>`__
 - `Totem <https://totemlabs.com/>`__
 - `Trakt <https://trakt.tv>`__
+- `Transformative Optics <https://www.transformativeoptics.com>`__
 - `TREW <https://trewgear.com/>`__
+- `TrovaTrip <https://trovatrip.com>`__
 - `True Finance <https://jointrue.com>`__
 - `Twitalyzer <http://www.twitalyzer.com>`__
 - `Tyfone <https://tyfone.com>`__
+- `UrbanForm <https://www.urbanform.us>`__
 - `Utensile <https://www.utensile.com>`__
 - `Valaurum <https://valaurum.com>`__
 - `Velomacchi <https://velomacchi.com/>`__
 - `Versionista <https://versionista.com/>`__
+- `Vesta <https://www.vesta.io>`__
+- `Vetsource <https://vetsource.com>`__
 - `Vexil Systems <https://vexilsystems.com>`__
+- `Vibes DIY <https://vibes.diy>`__
 - `VillaFact <https://villafact.com>`__
 - `Vobo <https://vobo.com>`__
 - `Vooks <https://www.vooks.com>`__
@@ -311,6 +386,7 @@ Active
 - `yourbrandlivecom <https://www.brandlive.com/>`__
 - `Zembula <https://www.zembula.com>`__ (formerly Scratch-It)
 - `Zicarta <https://beta.zicarta.com/>`__
+- `Zing Drone Solutions <https://zingdrone.com>`__
 - `ZiPede <http://zipede.com>`__
 - `Zippin Bio <https://www.zippinbio.com>`__
 - `ZOOM+ <https://www.zoomcare.com/>`__
@@ -330,11 +406,13 @@ Exited
 - Bass Masta
 - Bright.md
 - BrowserMob
+- CarePayment
 - Carevoyance
 - Cascadia.fm
 - CashStar
 - Cedexis
 - Chinook Book
+- ClearAccess
 - ClearEdge Power
 - Cloudability
 - `The Clymb <https://theclymb.com>`__
@@ -353,6 +431,7 @@ Exited
 - Elemental
 - EllisLab
 - ESS Inc
+- Extensis
 - Factor.io
 - FitDeck
 - Fourio
@@ -363,6 +442,8 @@ Exited
 - Giftango
 - Glider
 - globesherpa.com
+- Glukos
+- GoCamp
 - `HiringThing <https://www.hiringthing.com>`__
 - HUBB
 - Insitu
@@ -371,9 +452,11 @@ Exited
 - Jama Software
 - Janrain
 - Jive
+- Juno
 - Jyte
 - Kavi Corporation
 - Koan
+- LeadsRx
 - Lexcycle
 - Little Bird
 - Lucky Sort
@@ -402,6 +485,7 @@ Exited
 - `Paydici <https://paydici.com>`__
 - `PayRange <https://payrange.com>`__
 - perka
+- Pipeworks
 - Pixetell
 - Postano
 - `Provata Health <http://www.provatahealth.com>`__
@@ -415,6 +499,7 @@ Exited
 - `RNA Networks <https://rnanetworks.com>`__
 - Sabrix
 - Second Porch
+- Sensu
 - ShopIgniter
 - Showyou
 - Sightbox
@@ -425,14 +510,18 @@ Exited
 - SpaceView
 - `Sprintly <http://sprint.ly>`__
 - Stackery
+- StreamYard
+- Streem
 - Stumptown Game Machine
 - SurveyMonkey
+- SweetSpot
 - SwellPath
 - Switchboard
 - taplister
 - Thetus
 - tindie.com
 - Trapit
+- Tripwire
 - Twistlock
 - twurl
 - Uncorked Studios (formerly Gorlochs)
@@ -444,6 +533,7 @@ Exited
 - VendScreen
 - Version Tracker
 - Vets First Choice
+- Visere
 - Vizify
 - WalkerTracker
 - `Webtrends <https://www.webtrends.com>`__
