@@ -3,7 +3,7 @@ Portland, Oregon, startups
 
 This is an admittedly imperfect list of Portland startups. But it's a start. Please make suggestions, edits, and refinements so that this can be a more comprehensive list. When the status of a startup changes, please leave the name and append additional info within parens, e.g., (defunct), (acquired), (acquired by [Company name]), (formerly [Previous name]).
 
-Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. Know a company under Defunct that's still going? Add its home page and move it up to Active.
+Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
 **Current company count:** 1,065 (505 active, 158 exited, 402 defunct)
 
@@ -318,7 +318,7 @@ Active
 - `Ourtifact <https://ourtifact.com/>`__
 - `Pacific Light Technologies <https://pacificlighttech.com>`__
 - `Panic <https://panic.com/>`__
-- `Panthalassa <https://panthalassa.com>`__
+- `Panthalassa <https://panthalassa.com>`__ 🦄
 - `Parra Wine Co. <https://www.parrawineco.com>`__
 - `Pasito <https://pasito.ai/>`__
 - `Paxton AI <https://www.paxton.ai/>`__
@@ -578,7 +578,7 @@ Exited
 - Insitu
 - IOTAS
 - Iovation
-- Jama Software
+- Jama Software 🦄
 - Janrain
 - Jive
 - Juno
@@ -660,7 +660,7 @@ Exited
 - Uncorked Studios (formerly Gorlochs)
 - Unless Collective
 - Upsight Security
-- Vacasa
+- Vacasa 🦄
 - Vadio
 - Validated
 - Vault
