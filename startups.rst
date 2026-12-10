@@ -332,6 +332,7 @@ Inactive
 - Amplify Interactive (Exited)
 - Answerbox (Defunct)
 - Antenna (Defunct)
+- Antfly
 - AppFog (Exited)
 - AppThwack (Exited)
 - Arc School (Defunct)
