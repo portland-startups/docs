@@ -1,11 +1,11 @@
-Portland, Oregon, startups
-==========================
+Portland, Oregon, and SW Washington startups
+============================================
 
-This is an admittedly imperfect list of Portland startups. But it's a start. Please make suggestions, edits, and refinements so that this can be a more comprehensive list. When the status of a startup changes, please leave the name and append additional info within parens, e.g., (defunct), (acquired), (acquired by [Company name]), (formerly [Previous name]).
+This is an admittedly imperfect list of startups from Portland, the rest of Oregon, and Southwest Washington. But it's a start. Please make suggestions, edits, and refinements so that this can be a more comprehensive list.
 
-Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
+Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,065 (505 active, 158 exited, 402 defunct)
+**Current company count:** 1,077 (508 active, 165 exited, 404 defunct)
 
 Active
 ------
@@ -16,7 +16,6 @@ Active
 - `Action Sprout <https://actionsprout.com>`__
 - `Act-On Software <https://act-on.com>`__
 - `Agility Robotics <https://agilityrobotics.com>`__
-- `Agilyx <https://www.agilyx.com>`__
 - `AheadComputing <https://www.aheadcomputing.com>`__
 - `AI Strike <https://aistrike.com>`__
 - `Airbrx <https://airbrx.ai>`__
@@ -39,7 +38,6 @@ Active
 - `AscendArc <https://ascendarc.com>`__
 - `AskNicely <https://www.asknicely.com>`__
 - `Assistiv Labs <https://assistivlabs.com/>`__
-- `Athletemob <https://assistivlabs.com/>`__
 - `August and Wonder <https://augustwonder.com>`__
 - `Auspere <https://auspere.ai>`__
 - `authentic <https://authenticpx.com>`__
@@ -55,6 +53,7 @@ Active
 - `Beyond Pulse <https://beyondpulse.com>`__
 - `Bigleaf Networks <https://www.bigleaf.net>`__
 - `BikePortland <https://bikeportland.org>`__
+- `The Bioforge <https://www.thebioforge.com>`__
 - `Biomotum <https://www.biomotum.com>`__
 - `Birch Biosciences <https://www.birchbiosciences.com>`__
 - `Black Earth United <https://blackearthunited.com/>`__
@@ -65,7 +64,6 @@ Active
 - `Bold Reuse <https://boldreuse.com>`__
 - `Boots n All <https://www.bootsnall.com/>`__
 - `Boulder Care <https://www.boulder.care>`__
-- `Brainium Studios <https://brainium.com>`__
 - `Brandlive <https://www.brandlive.com>`__
 - `Brave Care <https://bravecare.com>`__
 - `BreezyFile <https://www.breezyfile.com>`__
@@ -85,12 +83,9 @@ Active
 - `Carry <https://www.thecarryapp.com>`__
 - `Case of Bass <https://caseofbass.com>`__
 - `CaseMark <https://casemark.com>`__
-- `CD Baby <https://cdbaby.com>`__
-- `Celly <http://cel.ly>`__
 - `Cendix <https://www.cendix.com>`__
 - `CenterSpace Software <https://www.centerspace.net>`__
 - `ChickTech <https://chicktech.org/>`__
-- `Circle Media <https://meetcircle.com/>`__
 - `CiteAds <https://citeads.wordpress.com/>`__
 - `CiviData <https://cividata.com>`__
 - `ClassHero <https://classhero.com>`__
@@ -145,6 +140,7 @@ Active
 - `Dust Moto <https://www.dustmoto.com>`__
 - `Dutchie <https://dutchie.com>`__
 - `Easeenet <https://easeenet.com>`__
+- `Ebb Health <https://ebbhealth.com>`__
 - `Eclypsium <https://eclypsium.com>`__
 - `Ecozoom <https://ecozoom.myshopify.com/>`__
 - `Edison Gauss <http://www.edisongauss.com>`__
@@ -207,6 +203,7 @@ Active
 - `Graze <https://www.graze.social>`__
 - `GrowthPlug <https://growthplug.com>`__
 - `Handful <https://handful.com>`__
+- `Harmonee AI <https://harmonee.ai>`__
 - `Haystack Robotics <https://haystackrobotics.com>`__
 - `Heart & Hustle Productions <https://heartandhustleproductions.com/>`__
 - `Hedy <https://www.hedy.ai>`__
@@ -231,12 +228,12 @@ Active
 - `Immunocombinex <https://immunocombinex.com>`__
 - `Incredible Corporation <http://buildincredible.com>`__
 - `In-It <https://in-it.com>`__
-- `Inpria <https://inpria.com>`__
 - `Instrument <https://www.instrument.com>`__
 - `Intrinsic Shaving <https://www.intrinsicshaving.com>`__
 - `Investor Match <https://investormatch.com/>`__
 - `InVivo Biosystems <https://invivobiosystems.com>`__
 - `itOS <https://itos.ai/>`__
+- `JoeScan <https://joescan.com>`__
 - `Kairo <https://kairoapp.co>`__
 - `Kannact <https://kannact.com/>`__
 - `Keen <https://www.keenfootwear.com>`__
@@ -313,9 +310,11 @@ Active
 - `Opal Labs <https://workwithopal.com/>`__
 - `OpenSesame <https://www.opensesame.com>`__
 - `Orca <https://orca.security>`__
+- `Osheru <https://osheru.com>`__
 - `Osprey cUAS <https://ospreycuas.com>`__
 - `Our Place <https://www.ourplace.community>`__
 - `Ourtifact <https://ourtifact.com/>`__
+- `Overwatch Imaging <https://www.overwatchimaging.com>`__
 - `Pacific Light Technologies <https://pacificlighttech.com>`__
 - `Panic <https://panic.com/>`__
 - `Panthalassa <https://panthalassa.com>`__ 🦄
@@ -324,6 +323,7 @@ Active
 - `Paxton AI <https://www.paxton.ai/>`__
 - `PDX Quake Prep <https://pdxquakeprep.com/>`__
 - `Pee World VR <https://peeworldvr.com/>`__
+- `Penderia Technologies <https://www.penderia.com>`__
 - `People Data Labs <https://www.peopledatalabs.com/>`__ (formerly TalentIQ)
 - `Perfect Company <https://perfect.tech>`__
 - `Permeta <https://www.permeta.ai>`__
@@ -336,6 +336,7 @@ Active
 - `Planet Argon <https://www.planetargon.com>`__
 - `Platformr <https://platformr.cloud>`__
 - `Playfic <https://playfic.com/>`__
+- `PNW Jobs <https://pnwjobs.com>`__
 - `Poached <https://poached.com/>`__
 - `Poached Jobs <https://poachedjobs.com>`__
 - `Polk Apothecary <https://polkapothecary.com>`__
@@ -424,6 +425,7 @@ Active
 - `Somos <https://www.somosxr.com>`__
 - `Sona <https://meetsona.ai>`__
 - `Sparkstone <https://sparkstonepdx.com>`__
+- `Sparrow Pharmaceuticals <https://sparrowpharma.com>`__
 - `SpecHub <https://spechub.app>`__
 - `SpiritWorks Software <https://productivity-software.com>`__
 - `Spoken <https://spoken.press>`__
@@ -463,6 +465,7 @@ Active
 - `Topsail <https://topsail.app>`__
 - `Torq <https://torq.io/>`__
 - `Totem <https://totemlabs.com/>`__
+- `TrailSpark <https://trailspark.com>`__
 - `Trakt <https://trakt.tv>`__
 - `Transformative Optics <https://www.transformativeoptics.com>`__
 - `TREW <https://trewgear.com/>`__
@@ -481,6 +484,7 @@ Active
 - `Vantage Compute <https://www.vantagecompute.ai>`__
 - `Veelo <https://veeloinc.com>`__
 - `Velomacchi <https://velomacchi.com/>`__
+- `VeriBuy <https://veribuy.io>`__
 - `Versionista <https://versionista.com/>`__
 - `Vesta <https://www.vesta.io>`__
 - `Vetsource <https://vetsource.com>`__
@@ -505,7 +509,6 @@ Active
 - `Wyrl <https://wyrl.io>`__
 - `YearOne <https://yearone.com/>`__ (formerly PocketMentor)
 - `Yorkshire Interactive <http://yorkshireinteractive.com/>`__
-- `yourbrandlivecom <https://www.brandlive.com/>`__
 - `Zembula <https://www.zembula.com>`__ (formerly Scratch-It)
 - `Zeto <https://zeto.tech>`__
 - `Zicarta <https://beta.zicarta.com/>`__
@@ -521,6 +524,7 @@ Exited
 
 - `4-tell.com <https://4-tell.com>`__
 - Absci
+- Agilyx (public, Euronext Oslo)
 - Amplify Interactive
 - AppFog
 - AppThwack
@@ -528,15 +532,18 @@ Exited
 - Avnera
 - Bac'n
 - Bass Masta
+- Brainium Studios (acquired by PLAYSTUDIOS)
 - Bright.md
 - BrowserMob
 - CarePayment
 - Carevoyance
 - Cascadia.fm
 - CashStar
+- CD Baby (acquired by Downtown)
 - Cedexis
 - Chinook Book
 - Chroma Signet
+- Circle Media (acquired by Aura)
 - ClearAccess
 - ClearEdge Power
 - Cloudability
@@ -575,6 +582,7 @@ Exited
 - GoCamp
 - `HiringThing <https://www.hiringthing.com>`__
 - HUBB
+- Inpria (acquired by JSR)
 - Insitu
 - IOTAS
 - Iovation
@@ -599,11 +607,13 @@ Exited
 - My Street Grocery
 - NetworthIQ
 - `New Relic <https://newrelic.com>`__
-- Next Reason
+- Next Reason (acquired by Unosquare, 2026)
 - `nexTC <https://www.nextcmaterials.com>`__
+- Nightdive Studios (acquired by Atari)
 - `nLIGHT <https://www.nlight.net>`__
 - Notion
 - `NurseGrid <https://nursegrid.com>`__
+- NuScale Power (public, NYSE)
 - Nvoicepay
 - Object Theory
 - onthego platforms
@@ -694,6 +704,7 @@ Defunct
 - Antenna
 - Arc School
 - Art Face Off
+- Athletemob
 - AudioName
 - Automagically
 - Avatron Software
@@ -727,6 +738,7 @@ Defunct
 - CASH Music
 - ccSync
 - CelleCast
+- Celly
 - CerCis Consulting
 - ChatFox
 - Chatura
