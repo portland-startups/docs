@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,198 (616 active, 168 exited, 414 defunct)
+**Current company count:** 1,199 (617 active, 168 exited, 414 defunct)
 
 Active
 ------
@@ -123,6 +123,7 @@ Active
 - `Conveyor <https://conveyor.com>`__
 - `Copatient <https://copatient.com>`__
 - `Core Defender AI <https://coredefender.ai>`__
+- `CouchClash <https://playcouchclash.com/>`__
 - `The Cracker King <https://thecrackerking.com>`__
 - `Creative Homies <https://www.creativehomies.com/>`__
 - `Creole Me Up <https://www.creolemeup.com>`__
