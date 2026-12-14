@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,199 (617 active, 173 exited, 409 defunct)
+**Current company count:** 1,198 (617 active, 174 exited, 407 defunct)
 
 Active
 ------
@@ -360,7 +360,7 @@ Active
 - `OIDO <https://oidohear.com>`__
 - `Oili <https://oili.app>`__
 - `Omorpho <https://omorpho.com>`__
-- `OneApp <https://oneapporegon.com>`__
+- `OneApp <https://oneapporegon.com>`__ (formerly NoAppFee)
 - `Opal Labs <https://workwithopal.com/>`__
 - `OpenSesame <https://www.opensesame.com>`__
 - `Optagen <https://optagen.ai>`__
@@ -798,6 +798,7 @@ Exited
 - Vizify
 - WalkerTracker
 - `Webtrends <https://www.webtrends.com>`__
+- WeoGeo (acquired by Trimble)
 - The WILD
 - wired.MD
 - Womply
@@ -866,8 +867,8 @@ Defunct
 - `chirpify <startups/chirpify.rst>`__
 - ChoiceA
 - Chroma
-- Churchkey Can Co
-- CitySpeek
+- `Churchkey Can Co <startups/churchkey.rst>`__
+- `CitySpeek <startups/cityspeek.rst>`__
 - Civil
 - Clear Memorial
 - Clibe
@@ -880,14 +881,14 @@ Defunct
 - CompanyCraft
 - Conscious Box
 - Contenture
-- CPUsage
+- `CPUsage <startups/cpusage.rst>`__
 - Creativity Gamelab
 - Cuddle Mattress
 - DADO Labs
 - DailyPath
 - Dart
 - Dashdok
-- db clay
+- `db clay <startups/dbclay.rst>`__
 - Dealdar
 - Deconstructed
 - Dedworks
@@ -939,7 +940,7 @@ Defunct
 - `GetWith <https://www.getwith.app>`__
 - GigaPan Systems
 - Gling
-- gliph
+- `gliph <startups/gliph.rst>`__
 - Go 2 Network
 - Goboz
 - Golf Clubs
@@ -974,7 +975,7 @@ Defunct
 - IDP Solutions
 - iFlipd
 - Imaginot
-- Imindi
+- `Imindi <startups/imindi.rst>`__
 - IncitED
 - Incredible
 - Indie Vinos
@@ -1024,7 +1025,7 @@ Defunct
 - Masa Fresh
 - MathLeap
 - Maurerville
-- MDiTV
+- `MDiTV <startups/mditv.rst>`__
 - menuish
 - Meshbox Design
 - MineCRM
@@ -1041,18 +1042,17 @@ Defunct
 - Morph Labs
 - Mountain Machine Games
 - M-Six
-- Mugasha
+- `Mugasha <startups/mugasha.rst>`__
 - Muut
 - My Fit Check
 - My World News
-- MyOpenID
+- `MyOpenID <startups/myopenid.rst>`__
 - MyReplayLive
 - Native Storytelling
 - Nebul.us
 - Newsti.ps
 - Newsvetter
 - NextStep.io
-- NoAppFee
 - Nourish Pops
 - Nouvola
 - Nozzl Media
@@ -1201,7 +1201,6 @@ Defunct
 - WbSrch
 - We Out Here Magazine
 - WeMakePDX
-- WeoGeo
 - What's Crowded
 - wifiPDX
 - Wordspreadz
