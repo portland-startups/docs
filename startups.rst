@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,199 (617 active, 168 exited, 414 defunct)
+**Current company count:** 1,199 (617 active, 173 exited, 409 defunct)
 
 Active
 ------
@@ -708,6 +708,7 @@ Exited
 - Lexcycle
 - Little Bird
 - Lucky Sort
+- Lumina (acquired by CareerArc)
 - Lytics
 - Manage My Co-op
 - Measureful
@@ -750,6 +751,7 @@ Exited
 - RipFog
 - Ritual Glaze
 - `RNA Networks <https://rnanetworks.com>`__
+- `Rumblefish <startups/rumblefish.rst>`__ (acquired by SESAC)
 - Sabrix
 - Second Porch
 - Sensu
@@ -763,6 +765,9 @@ Exited
 - SpaceView
 - `Sprintly <http://sprint.ly>`__
 - Stackery
+- Stepchange Group (acquired by Powered)
+- `Stikkit <startups/stikkit.rst>`__ (Values of n, acquired by Twitter)
+- Storycode (acquired by TigerLogic)
 - StreamYard
 - Streem
 - Stumptown Game Machine
@@ -806,7 +811,7 @@ Defunct
 - 19Marketplace
 - 38 Zeros
 - A Fourth Act
-- AboutUs
+- `AboutUs <startups/aboutus.rst>`__
 - Active Reload
 - Adherial
 - Advanced Inquiry Systems
@@ -844,7 +849,7 @@ Defunct
 - Bright Neighbor
 - Brightwork
 - BugShark
-- Bumped
+- `Bumped <startups/bumped.rst>`__
 - Cake Systems
 - Camp Near Me
 - cannecht
@@ -858,7 +863,7 @@ Defunct
 - CerCis Consulting
 - ChatFox
 - Chatura
-- chirpify
+- `chirpify <startups/chirpify.rst>`__
 - ChoiceA
 - Chroma
 - Churchkey Can Co
@@ -922,7 +927,7 @@ Defunct
 - Foxing
 - FUNDA
 - FXserve
-- GadgetTrak
+- `GadgetTrak <startups/gadgettrak.rst>`__
 - Gather Nuts
 - Gay Awakening Coffee
 - Generous
@@ -979,7 +984,7 @@ Defunct
 - Insidr
 - InstantAction
 - iPhorest
-- Iterasi
+- `Iterasi <startups/iterasi.rst>`__
 - JourneyGym
 - Joyous
 - JumperCut
@@ -1008,7 +1013,6 @@ Defunct
 - Lucidium
 - LuDela
 - Lumeno.us
-- Lumina
 - Lumiro
 - LUNARR
 - `Ma Wovens <https://ma-wovens.com>`__
@@ -1025,7 +1029,7 @@ Defunct
 - Meshbox Design
 - MineCRM
 - Minetta Brook
-- MioWorks
+- `MioWorks <startups/mioworks.rst>`__
 - Mirror Realms
 - MISE
 - Mitu
@@ -1074,7 +1078,7 @@ Defunct
 - Pincushion
 - Pinpoint Bookmarking
 - pivotplanet
-- Platial
+- `Platial <startups/platial.rst>`__
 - Player 01
 - Playmunity
 - Plexus Engine
@@ -1106,7 +1110,6 @@ Defunct
 - Rising Tide Innovations
 - Rock Show
 - Rocket Lift
-- Rumblefish
 - Salemarkd
 - SavorSearch
 - Scoreboard Invoicing
@@ -1139,7 +1142,7 @@ Defunct
 - Sphaera Solutions
 - Spkrly
 - Splash
-- SplashCast
+- `SplashCast <startups/splashcast.rst>`__
 - Sports Database
 - Spot Metrix
 - spotsi
@@ -1150,10 +1153,7 @@ Defunct
 - Startup River
 - StatDragon
 - Stayhound
-- Stepchange Group
-- Stikkit
 - Storiphi
-- Storycode
 - Stream PDX
 - Streamdal
 - Subatomic Studios
@@ -1205,7 +1205,7 @@ Defunct
 - What's Crowded
 - wifiPDX
 - Wordspreadz
-- Workfrom
+- `Workfrom <startups/workfrom.rst>`__
 - WorldState
 - Worldwide Nest
 - XOBXOB
