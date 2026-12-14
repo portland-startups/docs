@@ -1,0 +1,72 @@
+# Builds every .rst file in the repo into HTML and publishes it to GitHub Pages.
+# Content stays .rst so it still reads fine on github.com; links between .rst
+# files are rewritten to .html for the Pages copy only.
+#
+# One-time setup: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+
+name: Publish to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install docutils
+        run: pip install docutils
+
+      - name: Build HTML from .rst
+        run: |
+          set -euo pipefail
+          mkdir -p _site
+          find . -name '*.rst' -not -path './.git/*' -not -path './_site/*' | while read -r src; do
+            rel="${src#./}"
+            out="_site/${rel%.rst}.html"
+            mkdir -p "$(dirname "$out")"
+            # --halt=error fails the build on broken rst instead of publishing it
+            docutils --halt=error --link-stylesheet --stylesheet=/docs/style.css "$src" "$out"
+          done
+          # Relative links to .rst files point at the .html copies on Pages.
+          # Absolute links (https://...) are left alone.
+          find _site -name '*.html' -print0 | xargs -0 sed -i -E \
+            's#href="([^":]+)\.rst(\#[^"]*)?"#href="\1.html\2"#g'
+          cat > _site/style.css <<'CSS'
+          body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem;
+                 font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #222; }
+          a { color: #0b6e4f; }
+          h1, h2 { line-height: 1.2; }
+          table.docinfo th { text-align: left; padding-right: 1rem; }
+          CSS
+          touch _site/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
