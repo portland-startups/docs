@@ -44,10 +44,12 @@ jobs:
             # --halt=error fails the build on broken rst instead of publishing it
             docutils --halt=error --link-stylesheet --stylesheet=/docs/style.css "$src" "$out"
           done
-          # Relative links to .rst files point at the .html copies on Pages.
-          # Absolute links (https://...) are left alone.
+          # Links to this repo's own .rst files point at the .html copies on
+          # Pages: full github.com/portland-startups/docs links (blob or tree,
+          # any branch) and relative ones. Other absolute links are left alone.
           find _site -name '*.html' -print0 | xargs -0 sed -i -E \
-            's#href="([^":]+)\.rst(\#[^"]*)?"#href="\1.html\2"#g'
+            -e 's#href="https?://github\.com/portland-startups/docs/(blob|tree)/[^/"]+/([^"]+)\.rst(\#[^"]*)?"#href="/docs/\2.html\3"#g' \
+            -e 's#href="([^":]+)\.rst(\#[^"]*)?"#href="\1.html\2"#g'
           cat > _site/style.css <<'CSS'
           body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem;
                  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #222; }
