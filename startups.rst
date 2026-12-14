@@ -854,7 +854,7 @@ Defunct
 - CASH Music
 - ccSync
 - CelleCast
-- Celly
+- `Celly <startups/celly.rst>`__
 - CerCis Consulting
 - ChatFox
 - Chatura
