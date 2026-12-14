@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,200 (617 active, 168 exited, 415 defunct)
+**Current company count:** 1,198 (616 active, 168 exited, 414 defunct)
 
 Active
 ------
@@ -221,7 +221,6 @@ Active
 - `Galois <https://www.galois.com>`__
 - `Garliki <https://www.garlikipaste.com>`__
 - `Gear Up Sports <https://gearupwithus.com>`__
-- `GigaPan Systems <http://www.gigapansystems.com>`__
 - `GlideCycle <https://glidecycle.com>`__
 - `Goal 300 <https://goal300.earth>`__
 - `Goalden Hour <https://goaldenhour.com/>`__
@@ -901,7 +900,6 @@ Defunct
 - Earth Techling
 - Elli
 - Emoome
-- Emoomee
 - Energy Kaizen
 - EnviJet
 - FastFigures
@@ -933,7 +931,7 @@ Defunct
 - GEO'Supp
 - Get Gathered
 - `GetWith <https://www.getwith.app>`__
-- gigapan
+- GigaPan Systems
 - Gling
 - gliph
 - Go 2 Network
