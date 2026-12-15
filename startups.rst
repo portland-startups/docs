@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,199 (616 active, 174 exited, 409 defunct)
+**Current company count:** 1,230 (618 active, 195 exited, 417 defunct)
 
 Active
 ------
@@ -27,7 +27,6 @@ Active
 - `Akaya <https://www.akayatech.com>`__
 - `Aktiv <https://getaktiv.org>`__
 - `Alchemon <https://alchemon.net>`__
-- `Alerty <https://www.transcribbit.com>`__
 - `AlignICP <https://www.alignicp.com>`__
 - `Allegory Studios <https://allegory.world>`__
 - `AllGo <https://canweallgo.com/>`__
@@ -41,6 +40,7 @@ Active
 - `Appointlet <https://www.appointlet.com>`__
 - `Araceli Biosciences <https://www.aracelibio.com>`__
 - `Aris Hydronics <https://arishydronics.com>`__
+- `Aronora <https://www.aronora.com>`__
 - `AscendArc <https://ascendarc.com>`__
 - `AskNicely <https://www.asknicely.com>`__
 - `Assistiv Labs <https://assistivlabs.com/>`__
@@ -48,6 +48,7 @@ Active
 - `August and Wonder <https://augustwonder.com>`__
 - `Auspere <https://auspere.ai>`__
 - `authentic <https://authenticpx.com>`__
+- `The AV Department <https://theavdept.com/>`__ (formerly TheAVproject)
 - `B Line <https://b-linepdx.com>`__
 - `Backabit <https://backabit.com>`__
 - `BAKERpedia <https://bakerpedia.com>`__
@@ -60,7 +61,6 @@ Active
 - `Befunky <https://www.befunky.com>`__
 - `BEHCA <https://behca.com>`__
 - `beLoved Health <https://www.beloved.health>`__
-- `BetaTrek <https://betatrek.wordpress.com/>`__
 - `Beyond Pulse <https://beyondpulse.com>`__
 - `Bible Club Jewelry <https://bibleclubjewelry.com>`__
 - `Bigleaf Networks <https://www.bigleaf.net>`__
@@ -100,7 +100,6 @@ Active
 - `Cendix <https://www.cendix.com>`__
 - `CenterSpace Software <https://www.centerspace.net>`__
 - `ChickTech <https://chicktech.org/>`__
-- `CiteAds <https://citeads.wordpress.com/>`__
 - `CiviData <https://cividata.com>`__
 - `ClassHero <https://classhero.com>`__
 - `Clean Haus <https://clean.haus>`__
@@ -133,6 +132,7 @@ Active
 - `Curiate <https://curiate.app>`__
 - `Currents <https://www.currents.market>`__
 - `Customer.io <https://customer.io>`__
+- `CytoDyn <https://www.cytodyn.com>`__
 - `D8TAOPS <https://www.d8taops.com>`__
 - `Daily Chela <https://dailychela.com>`__
 - `Dappled Tonic <https://www.dappledtonic.com>`__
@@ -157,15 +157,14 @@ Active
 - `DockChron <https://dockchron.com>`__
 - `Doctor Notes <https://getdoctornotes.com>`__
 - `Drawn Hungry <https://www.drawnhungry.com>`__
-- `Droneseed <https://www.mastreforest.com>`__
 - `Dronze <https://dronze.com>`__
 - `Dtocs <https://dtocs.com>`__
 - `Dust Moto <https://www.dustmoto.com>`__
-- `Dutchie <https://dutchie.com>`__
+- `Dutchie <https://dutchie.com>`__ 🦄
 - `Easeenet <https://easeenet.com>`__
 - `Ebb Health <https://ebbhealth.com>`__
 - `Eclypsium <https://eclypsium.com>`__
-- `Ecozoom <https://ecozoom.myshopify.com/>`__
+- `Ecozoom <https://ecozoom.com>`__
 - `Edison Gauss <http://www.edisongauss.com>`__
 - `El Hempe Spirits <https://www.el-hempe.com>`__
 - `Elevation Lab <https://www.elevationlab.com>`__
@@ -185,7 +184,7 @@ Active
 - `EveryDeveloper <https://everydeveloper.com>`__
 - `Experitas <https://experitas.com>`__
 - `Explico <https://explico.dev>`__
-- `Exterro <https://www.exterro.com/>`__
+- `Exterro <https://www.exterro.com/>`__ 🦄
 - `EYEONIZE <https://www.eyeonize.com>`__
 - `Facteus <https://www.facteus.com>`__
 - `Fairly <https://www.fairly.com>`__
@@ -228,9 +227,9 @@ Active
 - `Good Wolf <https://drinkgoodwolf.com>`__
 - `Goodeye Labs <https://www.goodeyelabs.com>`__
 - `Goumi <https://goumikids.com>`__
-- `Gramfeed <http://www.gramfeed.com>`__
 - `Graze <https://www.graze.social>`__
 - `GridStor <https://gridstor.com>`__
+- `Grovemade <https://grovemade.com>`__
 - `GrowthPlug <https://growthplug.com>`__
 - `Handful <https://handful.com>`__
 - `Harmonee AI <https://harmonee.ai>`__
@@ -247,6 +246,7 @@ Active
 - `HILOS <https://www.hilos.studio/>`__
 - `Hindsight VIP <https://hindsight.vip>`__
 - `HirelyAI <https://www.hirelyai.com>`__
+- `HiringThing <https://www.hiringthing.com>`__
 - `Holm Made Toffee <https://holmmadetoffee.com>`__
 - `Honey Mama's <https://honeymamas.com>`__
 - `House Happy <https://househappy.com/>`__
@@ -320,6 +320,7 @@ Active
 - `Manny's Choice <https://mannyschoiceflour.com>`__
 - `Maple XO <https://maplexo.com>`__
 - `Mapricot <https://mapricot.com>`__
+- `Mast Reforestation <https://www.mastreforest.com>`__ (formerly DroneSeed)
 - `Maté Party <https://drinkmateparty.com>`__
 - `MAV Unlimited <https://mavunlimited.com>`__
 - `Mebot.ai <https://www.mebot.ai>`__
@@ -347,7 +348,6 @@ Active
 - `Neocities <https://neocities.org>`__
 - `Neurosom <https://neurosom.com>`__
 - `Nexgarden <https://www.nexgarden.com>`__
-- `Night & Day Studios <http://www.nightandday.com>`__
 - `NLM Photonics <https://nlmphotonics.com>`__
 - `Nodify <https://nodify.io/>`__
 - `Nombolo <https://nombolo.com>`__
@@ -359,11 +359,12 @@ Active
 - `OIDO <https://oidohear.com>`__
 - `Oili <https://oili.app>`__
 - `Omorpho <https://omorpho.com>`__
+- `Onboard Dynamics <https://onboarddynamics.com>`__
 - `OneApp <https://oneapporegon.com>`__ (formerly NoAppFee)
 - `Opal Labs <https://workwithopal.com/>`__
 - `OpenSesame <https://www.opensesame.com>`__
 - `Optagen <https://optagen.ai>`__
-- `Orca <https://orca.security>`__
+- `Orca <https://orca.security>`__ 🦄
 - `Orox Leather Co. <https://www.oroxleather.com>`__
 - `Osheru <https://osheru.com>`__
 - `Osprey cUAS <https://ospreycuas.com>`__
@@ -383,6 +384,7 @@ Active
 - `Patchmarks <https://www.patchmarks.com>`__
 - `Paxbytes <https://www.paxbytes.com>`__ (formerly Resplain)
 - `Paxton AI <https://www.paxton.ai/>`__
+- `PayRange <https://payrange.com>`__
 - `PDX Quake Prep <https://pdxquakeprep.com/>`__
 - `Pee World VR <https://peeworldvr.com/>`__
 - `Penderia Technologies <https://www.penderia.com>`__
@@ -398,7 +400,6 @@ Active
 - `PJRC <https://www.pjrc.com>`__
 - `Planet Argon <https://www.planetargon.com>`__
 - `Platformr <https://platformr.cloud>`__
-- `Playfic <https://playfic.com/>`__
 - `Plentiful <https://plentiful.ai>`__
 - `PlumBuddy <https://plumbuddy.co>`__
 - `PNW Jobs <https://pnwjobs.com>`__
@@ -411,7 +412,6 @@ Active
 - `Portland Design Works <https://ridepdw.com>`__
 - `Portland Gear <https://portlandgear.com>`__
 - `PortlandLabs <https://www.portlandlabs.com/>`__
-- `Portwiture <https://portwiture.com>`__
 - `Positron Charging <https://positroncharging.com>`__
 - `PourUp <https://pourup.com>`__
 - `PowerLattice <https://www.powerlatticeinc.com>`__
@@ -449,10 +449,10 @@ Active
 - `ReliaSystems <https://relia-systems.com>`__
 - `Remco Tools <https://www.remcotools.com>`__
 - `Reperio Health <https://www.reperiohealth.com/>`__
+- `Responsive <https://www.responsive.io>`__ (formerly RFPIO)
 - `Revant Optics <https://www.revantoptics.com>`__
 - `Revyse <https://revyse.com>`__
 - `Rewire Neuro <https://rewire.ai>`__
-- `RFPio <https://www.responsive.io>`__
 - `Ribbn <https://www.ribbn.ai/>`__
 - `Rigado <https://www.rigado.com>`__
 - `Rill Social <https://www.rillsocial.com/>`__
@@ -465,12 +465,14 @@ Active
 - `Rose City Games <https://www.rosecitygames.com/>`__
 - `Roxxem <https://www.roxxem.com>`__
 - `RS Works <https://resumescripter.com/rsworks>`__
+- `Ruby <https://www.ruby.com>`__ (formerly Ruby Receptionists)
 - `Rule42 <https://rule42.com/>`__
 - `Rumpl <https://rumpl.com>`__
 - `The Run Experience <https://therunexperience.com>`__
 - `Rute Foundations <https://rutefoundations.com>`__
 - `Sackcloth & Ashes <https://sackclothandashes.com>`__
 - `Salsas del Barrio <https://salsasdelbarrio.com>`__
+- `Salt & Straw <https://saltandstraw.com>`__
 - `Samson Sky <https://www.samsonsky.com>`__
 - `Sankofa Lumber <https://www.sankofalumber.com>`__
 - `Savorease <https://savorease.com>`__
@@ -507,6 +509,7 @@ Active
 - `Slumberkins <https://slumberkins.com/>`__
 - `Small World News <https://smallworldnews.tv/>`__
 - `Smarsh <https://www.smarsh.com>`__
+- `Smith Teamaker <https://www.smithtea.com>`__
 - `Snoopfeed <https://snoopfeed.com>`__
 - `Soapbox Theory <https://soapboxtheory.com>`__
 - `SokoLife <https://sokolife.com>`__
@@ -543,13 +546,12 @@ Active
 - `Tanglewood Beverage Company <https://www.tanglewoodbevco.com>`__
 - `Tapedeck <https://www.tapedeck.co>`__
 - `Tau Science Corporation <http://tauscience.com>`__
-- `Teak <https://carrot.com/>`__ (formerly Carrot)
+- `Teak <https://teak.io>`__ (formerly Carrot)
 - `teamhively.com <https://teamhively.com/>`__
 - `Teaminal <https://www.teaminal.com>`__
 - `TeamSnap <https://www.teamsnap.com>`__
 - `Tellagence <https://tellagence.ai>`__
 - `thatDot <https://thatdot.com>`__
-- `TheAVproject <https://theavdept.com/>`__
 - `Thread <https://thread.app>`__
 - `TickCheck <https://www.tickcheck.us>`__
 - `TKG Security <https://www.tkg-security.com>`__
@@ -559,7 +561,7 @@ Active
 - `Tono Latino <https://tonolatino.com>`__
 - `Toolbelt <https://toolbelt.work>`__
 - `Topsail <https://topsail.app>`__
-- `Torq <https://torq.io/>`__
+- `Torq <https://torq.io/>`__ 🦄
 - `Tortis Sportswear <https://tortissportswear.com>`__
 - `Totem <https://totemlabs.com/>`__
 - `Trace <https://www.trace3d.app>`__
@@ -568,6 +570,7 @@ Active
 - `Trailspark <https://www.trailspark.ai>`__
 - `Training to Impact <https://trainingtoimpact.com>`__
 - `Trakt <https://trakt.tv>`__
+- `Transcribbit <https://www.transcribbit.com>`__ (formerly Alerty)
 - `Transformative Optics <https://www.transformativeoptics.com>`__
 - `TREW <https://trewgear.com/>`__
 - `Triagenics <https://triagenics.com>`__
@@ -575,7 +578,6 @@ Active
 - `True Finance <https://jointrue.com>`__
 - `Trunknode <https://trunknode.com>`__
 - `Tvavium <https://tvavium.ai>`__
-- `Twitalyzer <http://www.twitalyzer.com>`__
 - `Tyfone <https://tyfone.com>`__
 - `Unosquare <https://www.unosquare.com>`__
 - `Upland Autowerks <https://uplandautowerks.com>`__
@@ -597,6 +599,7 @@ Active
 - `VillaFact <https://villafact.com>`__
 - `Vinyl on Demand <https://vinylondemand.wixsite.com>`__
 - `Vobo <https://vobo.com>`__
+- `Voodoo Doughnut <https://voodoodoughnut.com>`__
 - `Vooks <https://www.vooks.com>`__
 - `Vota <https://vota.app>`__
 - `Vuetastic Jerky <https://vuetasticjerky.com>`__
@@ -606,7 +609,6 @@ Active
 - `WedBrilliant <https://wedbrilliant.com/>`__
 - `Wicked Quick <https://www.wickedquick.com>`__
 - `Wicked Saints <https://wickedsaints.studio>`__
-- `Wikisway <https://wikisway.com>`__
 - `WILDFANG <https://www.wildfang.com>`__
 - `Wildfire Water Solutions <https://wildfirewater.com>`__
 - `WiseOx <https://wiseox.com>`__
@@ -630,180 +632,201 @@ Active
 Exited
 ------
 
-- `4-tell.com <https://4-tell.com>`__
-- Absci
+- `4-tell.com <https://4-tell.com>`__ (acquired by Searchspring)
+- Absci (public, Nasdaq: ABSI, 2021) 🦄
 - Agility Robotics (public, Nasdaq: AGLT, 2026) 🦄
-- Agilyx (public, Euronext Oslo)
+- Agilyx (public, Oslo Børs: AGLX, 2020)
 - Amplify Interactive
-- AppFog
+- AppFog (acquired by CenturyLink, 2013)
 - AppThwack
 - Athletepath
-- Avnera
+- Avnera (acquired by Skyworks, 2018)
 - Bac'n
 - Bass Masta
+- Bend Research (acquired by Capsugel, 2013)
 - Brainium Studios (acquired by PLAYSTUDIOS)
-- Bright.md
+- Brammo (motorcycle business acquired by Polaris, 2015)
+- Bright.md (acquired by Evernorth, 2023)
 - BrowserMob
 - C1 (formerly ConductorOne; acquired by Workday, 2026)
-- CarePayment
+- Caravel (acquired by Commsor, 2022)
+- CarePayment (acquired by Cedar Springs Capital and Crestline Investors, 2017)
 - Carevoyance
 - Cascadia.fm
 - CashStar
 - CD Baby (acquired by Downtown)
-- Cedexis
+- Cedexis (acquired by Citrix, 2018)
 - Chinook Book
 - Chroma Signet
 - Circle Media (acquired by Aura)
 - ClearAccess
 - ClearEdge Power
 - Cloudability (acquired by Apptio)
-- `The Clymb <https://theclymb.com>`__
+- `The Clymb <https://theclymb.com>`__ (acquired by LeftLane Sports, 2015)
 - Code Scouts
 - COLOURlovers
+- Concentric Sky (acquired by Instructure, 2022)
 - Conversa Health
 - CoolerEmail
-- Corillian
-- Cozy
+- Corillian (acquired by CheckFree, 2007)
+- Cozy (acquired by CoStar Group, 2018)
 - Creative Market
 - `Critical Path Software <startups/criticalpath.rst>`__ (acquired by eBay, 2010)
 - Crowd Factory
+- CrowdCompass (acquired by Cvent, 2012)
 - CSG Pro
+- Dave's Killer Bread (acquired by Flowers Foods, 2015)
 - DeepSurface (acquired by AttackIQ, 2025)
 - Deviceflow
 - `dot dot dash <https://dotdotdash.com>`__ (formerly Stublisher)
 - EasyHome
 - Ecobadlandz
-- Elemental
+- Electrical Geodesics (acquired by Philips, 2017)
+- Elemental (acquired by Amazon, 2015)
 - EllisLab
-- Expensify
+- Embed (acquired by FTX, 2022)
+- Expensify (public, Nasdaq: EXFY, 2021) 🦄
 - Extensis
 - Factor.io
 - FitDeck
 - Fourio
 - Frappr
 - FriendsCall.Me
-- Geoloqi
+- G5 (acquired by RealPage, 2021)
+- Geoloqi (acquired by Esri, 2012)
 - GetListed
-- Giftango
+- Giftango (acquired by InComm, 2013)
 - Glider
 - globesherpa.com
 - Glukos
 - GoCamp
-- `HiringThing <https://www.hiringthing.com>`__
+- HealthSparq (acquired by Kyruus, 2021)
 - HUBB
+- Humm Kombucha (acquired by SYSTM Foods, 2024)
+- Hydro Flask (acquired by Helen of Troy, 2016)
+- IDX (formerly ID Experts; acquired by ZeroFox, 2022)
+- Innovyze (acquired by Autodesk, 2021) 🦄
 - Inpria (acquired by JSR)
-- Insitu
+- Insitu (acquired by Boeing, 2008)
 - IOTAS
-- Iovation
+- Iovation (acquired by TransUnion, 2018)
 - Jama Software (acquired by Francisco Partners, 2024) 🦄
-- Janrain
-- Jive
-- Juno
+- Janrain (acquired by Akamai, 2019)
+- Jive (public, Nasdaq: JIVE, 2011; acquired by Aurea, 2017)
+- Juno (acquired by Ramp, 2026)
 - Jyte
 - Kavi Corporation
-- Koan
+- Koan (product acquired by Gtmhub, 2021)
+- Kubos (assets acquired by Xplore, 2022)
 - LeadsRx
 - Lexcycle
 - Little Bird
 - Lucky Sort
 - Lumina (acquired by CareerArc)
-- Lytics
+- Lytics (acquired by Contentstack, 2025)
 - Manage My Co-op
 - Measureful
 - Meridian
 - Mineral (formerly MammothHR)
 - `Mirador Financial <https://miradorfin.com>`__
 - MobileRQ
+- Molecular Probes (acquired by Invitrogen, 2003)
 - My Street Grocery
 - NetworthIQ
-- `New Relic <https://newrelic.com>`__
+- `New Relic <https://newrelic.com>`__ (public, NYSE: NEWR, 2014; acquired by Francisco Partners and TPG, 2023) 🦄
 - Next Reason (acquired by Unosquare, 2026)
-- `nexTC <https://www.nextcmaterials.com>`__
+- `nexTC <https://www.nextcmaterials.com>`__ (acquired by Tandem PV, 2026)
 - Nightdive Studios (acquired by Atari)
-- `nLIGHT <https://www.nlight.net>`__
-- Notion
-- `NurseGrid <https://nursegrid.com>`__
-- NuScale Power (public, NYSE)
+- `nLIGHT <https://www.nlight.net>`__ (public, Nasdaq: LASR, 2018) 🦄
+- Notion (acquired by Jama Software, 2018)
+- `NurseGrid <https://nursegrid.com>`__ (acquired by HealthStream, 2020)
+- NuScale Power (public, NYSE: SMR, 2022) 🦄
 - Nvoicepay
 - Object Theory
 - onthego platforms
 - Ontier
 - OpenSourcery
 - Orchestra Software
-- Orchestrate
+- Orchestrate (acquired by CenturyLink, 2015)
 - Outdoor Project
 - `Paleo Plan <https://www.paleoplan.com>`__
 - `Paydici <https://paydici.com>`__
-- `PayRange <https://payrange.com>`__
 - perka
 - Pipeworks
 - Pixetell
 - Planar Systems (acquired by Leyard, 2015)
 - Postano
-- `Provata Health <http://www.provatahealth.com>`__
-- `Puppet <https://www.puppet.com>`__
-- Reclaim AI
+- Provata Health (acquired by StayWell, 2018)
+- ProviderJobs (acquired by Beginly, 2025)
+- `Puppet <https://www.puppet.com>`__ (acquired by Perforce, 2022)
+- Reclaim AI (acquired by Dropbox, 2024)
 - Reflect
+- Rentrak (merged with comScore, 2016)
 - Reportedly
-- `Ride Report <https://www.ridereport.com>`__
+- `Ride Report <https://www.ridereport.com>`__ (acquired by INRIX, 2023)
 - RipFog
 - Ritual Glaze
-- `RNA Networks <https://rnanetworks.com>`__
+- RNA Networks (acquired by Dell, 2011)
 - `Rumblefish <startups/rumblefish.rst>`__ (acquired by SESAC)
-- Sabrix
+- Sabrix (acquired by Thomson Reuters, 2009)
 - Second Porch
-- Sensu
+- Sensu (acquired by Sumo Logic, 2021)
+- Shape (acquired by NinjaCat, 2022)
 - ShopIgniter
 - Showyou
 - Sightbox
-- Simple
-- Skyward
+- Simple (acquired by BBVA, 2014)
+- Skyward (acquired by Verizon, 2017)
 - Small Society
 - Smart Mocha
 - SpaceView
 - `Sprintly <http://sprint.ly>`__
-- Stackery
+- Stackery (acquired by Amazon Web Services)
 - Stepchange Group (acquired by Powered)
 - `Stikkit <startups/stikkit.rst>`__ (Values of n, acquired by Twitter)
 - Storycode (acquired by TigerLogic)
-- StreamYard
-- Streem
+- StreamYard (acquired by Hopin, 2021)
+- Streem (acquired by Frontdoor, 2019)
+- Stumptown Coffee Roasters (acquired by Peet's, 2015)
 - Stumptown Game Machine
-- SurveyMonkey
+- SurveyMonkey (public, Nasdaq: SVMK, 2018; acquired by STG, 2023) 🦄
 - SweetSpot
 - SwellPath
-- Switchboard
+- Switchboard (merged with Hearken, 2020)
 - SynPlexity (acquired by Azenta, 2026)
 - taplister
 - Thetus
 - tindie.com
 - Tomegavax
+- Topbox (acquired by Khoros, 2021)
 - Trapit
 - `Treehouse <startups/treehouse.rst>`__ (acquired by Xenon Partners, 2021)
-- Tripwire
-- Twistlock
+- Tripwire (acquired by Belden, 2015)
+- Twistlock (acquired by Palo Alto Networks, 2019)
 - twurl
 - Uncorked Studios (formerly Gorlochs)
 - Unless Collective
 - Upsight Security
-- Vacasa 🦄
+- Vacasa (public, Nasdaq: VCSA, 2021; acquired by Casago, 2025) 🦄
 - Vadio
 - Validated
-- Vault
+- Vault (acquired by Acorns, 2017)
 - VendScreen
 - Version Tracker
-- Vets First Choice
+- Vets First Choice (merged with Henry Schein Animal Health to form Covetrus, 2019)
+- Viewpoint (acquired by Trimble, 2018) 🦄
 - Visere
 - Vizify
+- VodPod (acquired by Lockerz, 2011)
 - WalkerTracker
-- `Webtrends <https://www.webtrends.com>`__
+- `Webtrends <https://www.webtrends.com>`__ (acquired by NetIQ, 2001) 🦄
 - WeoGeo (acquired by Trimble)
 - The WILD
 - wired.MD
 - Womply
-- Zapproved
+- Zapproved (acquired by Exterro, 2023)
 - Zipcan
-- ZoomInfo
+- ZoomInfo (public, Nasdaq: ZI, 2020) 🦄
 
 Defunct
 -------
@@ -822,6 +845,7 @@ Defunct
 - Answerbox
 - Antenna
 - Arc School
+- Arcimoto (public, Nasdaq 2017; assets acquired by Volara Motorsports Group, 2026)
 - Art Face Off
 - Athletemob
 - AudioName
@@ -829,6 +853,7 @@ Defunct
 - `Avatron Software <startups/avatron.rst>`__
 - Ballroom
 - Betabook
+- BetaTrek
 - Bigdaa
 - Bilingualhire
 - Binster
@@ -867,6 +892,7 @@ Defunct
 - ChoiceA
 - Chroma
 - `Churchkey Can Co <startups/churchkey.rst>`__
+- CiteAds
 - Citizenly
 - `CitySpeek <startups/cityspeek.rst>`__
 - Civil
@@ -909,7 +935,7 @@ Defunct
 - Emoome
 - Energy Kaizen
 - EnviJet
-- ESS Inc (formerly Energy Storage Systems; public, NYSE 2021; shut down 2026)
+- ESS Inc (formerly Energy Storage Systems; public, NYSE 2021; shut down 2026) 🦄
 - FastFigures
 - Favery
 - Find Wellness
@@ -939,7 +965,7 @@ Defunct
 - GEO'Supp
 - Get Gathered
 - `GetWith <https://www.getwith.app>`__
-- GigaPan Systems
+- GigaPan Systems (hardware division acquired by OmegaBrandess, 2014)
 - Gling
 - `gliph <startups/gliph.rst>`__
 - Go 2 Network
@@ -950,6 +976,7 @@ Defunct
 - GoRecess
 - GoSeeTell
 - Gradetree
+- Gramfeed
 - Graph Alchemist
 - GreenRenter
 - Grey Duck Ice Cream
@@ -1054,6 +1081,7 @@ Defunct
 - Newsti.ps
 - Newsvetter
 - NextStep.io
+- Night & Day Studios
 - Nourish Pops
 - Nouvola
 - Nozzl Media
@@ -1081,12 +1109,14 @@ Defunct
 - pivotplanet
 - `Platial <startups/platial.rst>`__
 - Player 01
+- Playfic
 - Playmunity
 - Plexus Engine
 - Plunk
 - Pocket Bounty
 - Portland Small Business
 - Portland's Own
+- Portwiture
 - PressVI
 - PrestoBox
 - Pretendasaurus
@@ -1184,6 +1214,7 @@ Defunct
 - Truyu
 - Tubaloo
 - Tweetpeek
+- Twitalyzer
 - TwitterThreads
 - Uprinta
 - Upstart Labs
@@ -1195,7 +1226,6 @@ Defunct
 - Viddiyo
 - Vizme
 - Vocal Nation
-- VodPod
 - VoicePass Technology
 - Void
 - VRN Jobs
@@ -1204,6 +1234,7 @@ Defunct
 - WeMakePDX
 - What's Crowded
 - wifiPDX
+- Wikisway
 - Wordspreadz
 - `Workfrom <startups/workfrom.rst>`__
 - WorldState
