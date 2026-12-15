@@ -666,7 +666,7 @@ Exited
 - Corillian
 - Cozy
 - Creative Market
-- Critical Path Software
+- `Critical Path Software <startups/criticalpath.rst>`__ (acquired by eBay, 2010)
 - Crowd Factory
 - CSG Pro
 - DeepSurface (acquired by AttackIQ, 2025)
