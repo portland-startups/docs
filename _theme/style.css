@@ -1,0 +1,151 @@
+/* Silicon Florist look for the Portland startups docs site.
+   Matches siliconflorist.com (Lenscap theme): Lobster Two headings,
+   Roboto body at 19px, SF pink links, SF gray footer. */
+
+:root {
+  --sf-text: #272c30;
+  --sf-head: #515151;
+  --sf-link: #db005b;
+  --sf-link-dark: #a80046;
+  --sf-muted: #777777;
+  --sf-rule: #eeeeee;
+  --sf-soft: #f9f9f9;
+  --sf-width: 880px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--sf-text);
+  font: 19px/1.7 Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--sf-link); text-decoration: none; transition: color .15s; }
+a:hover, a:focus { color: var(--sf-link-dark); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ------------------------------------------------------------ header */
+.sf-header {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 32px 24px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 32px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--sf-rule);
+}
+.sf-logo img { display: block; height: 100px; width: auto; }
+.sf-logo:hover { text-decoration: none; }
+.sf-nav { display: flex; gap: 6px 24px; flex-wrap: wrap; font-size: 15px; font-weight: 500; }
+.sf-nav a { padding: 4px 0; }
+.sf-nav a.sf-strong { font-weight: 700; }
+
+/* ------------------------------------------------------------ page */
+.sf-wrap { max-width: var(--sf-width); margin: 0 auto; padding: 44px 24px 72px; }
+
+h1, h2, h3, h1.title {
+  font-family: "Lobster Two", Georgia, serif;
+  font-weight: 700;
+  color: var(--sf-head);
+  line-height: 1.15;
+  letter-spacing: .2px;
+}
+h1, h1.title { font-size: 44px; margin: 0 0 22px; }
+h2 { font-size: 30px; margin: 48px 0 12px; }
+h3 { font-size: 24px; margin: 32px 0 8px; }
+h1 a, h2 a, h3 a, a.toc-backref { color: inherit; }
+h1 a:hover, h2 a:hover, h3 a:hover { color: inherit; text-decoration: none; }
+
+p { margin: 0 0 18px; }
+strong { font-weight: 700; }
+
+ul, ol { padding-left: 1.3em; margin: 0 0 18px; }
+li { margin: 5px 0; }
+li > p { margin: 0; }
+
+/* ------------------------------------------------------------ fact box
+   The field list at the top of a company page (:Status:, :Founders: ...) */
+dl.field-list, dl.docinfo {
+  background: var(--sf-soft);
+  border: 1px solid var(--sf-rule);
+  border-left: 4px solid var(--sf-link);
+  border-radius: 8px;
+  padding: 18px 24px;
+  margin: 0 0 36px;
+  font-size: 16px;
+  line-height: 1.5;
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 20px;
+  row-gap: 9px;
+}
+dl.field-list dt, dl.docinfo dt {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--sf-muted);
+  padding-top: 3px;
+}
+dl.field-list dd, dl.docinfo dd { margin: 0; }
+dl.field-list dd p, dl.docinfo dd p { margin: 0; }
+dl.field-list dt .colon, dl.docinfo dt .colon { display: none; }
+
+/* ------------------------------------------------------------ company page sections */
+#silicon-florist-coverage ul { list-style: none; padding-left: 0; }
+#silicon-florist-coverage li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--sf-rule);
+  margin: 0;
+}
+#silicon-florist-coverage li:last-child { border-bottom: 0; }
+
+#sources { font-size: 16px; color: #555; }
+#sources h2 { font-size: 24px; }
+
+/* ------------------------------------------------------------ the A–Z list */
+#active > ul, #exited > ul, #defunct > ul {
+  list-style: none;
+  padding-left: 0;
+  font-size: 17px;
+}
+@media (min-width: 900px) {
+  .sf-wrap:has(#defunct) { max-width: 1100px; }
+  #active > ul, #exited > ul, #defunct > ul { columns: 3; column-gap: 36px; }
+}
+@media (min-width: 640px) and (max-width: 899px) {
+  #active > ul, #exited > ul, #defunct > ul { columns: 2; column-gap: 32px; }
+}
+#active > ul li, #exited > ul li, #defunct > ul li { break-inside: avoid; margin: 0 0 6px; }
+
+/* ------------------------------------------------------------ footer */
+.sf-footer {
+  background: #515151;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.6;
+  padding: 40px 24px;
+  text-align: center;
+}
+.sf-footer p { margin: 0 0 6px; }
+.sf-footer a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.sf-footer a:hover { color: #ffd0e2; }
+
+/* ------------------------------------------------------------ small screens */
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .sf-header { padding: 22px 18px 18px; }
+  .sf-logo img { height: 64px; }
+  .sf-nav { font-size: 14px; gap: 4px 16px; }
+  .sf-wrap { padding: 28px 18px 56px; }
+  h1, h1.title { font-size: 34px; }
+  h2 { font-size: 26px; }
+  dl.field-list, dl.docinfo { grid-template-columns: 1fr; row-gap: 2px; padding: 16px 18px; }
+  dl.field-list dd, dl.docinfo dd { margin-bottom: 10px; }
+}

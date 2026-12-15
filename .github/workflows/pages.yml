@@ -41,8 +41,11 @@ jobs:
             rel="${src#./}"
             out="_site/${rel%.rst}.html"
             mkdir -p "$(dirname "$out")"
-            # --halt=error fails the build on broken rst instead of publishing it
-            docutils --halt=error --link-stylesheet --stylesheet=/docs/style.css "$src" "$out"
+            # --halt=warning fails the build on any rst warning (a short title
+            # underline, a bad link) instead of publishing the warning text.
+            # _theme/template.txt wraps every page in the Silicon Florist look.
+            docutils --halt=warning --template=_theme/template.txt \
+              --link-stylesheet --stylesheet=/docs/style.css "$src" "$out"
           done
           # Links to this repo's own .rst files point at the .html copies on
           # Pages: full github.com/portland-startups/docs links (blob or tree,
@@ -50,13 +53,7 @@ jobs:
           find _site -name '*.html' -print0 | xargs -0 sed -i -E \
             -e 's#href="https?://github\.com/portland-startups/docs/(blob|tree)/[^/"]+/([^"]+)\.rst(\#[^"]*)?"#href="/docs/\2.html\3"#g' \
             -e 's#href="([^":]+)\.rst(\#[^"]*)?"#href="\1.html\2"#g'
-          cat > _site/style.css <<'CSS'
-          body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem;
-                 font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #222; }
-          a { color: #0b6e4f; }
-          h1, h2 { line-height: 1.2; }
-          table.docinfo th { text-align: left; padding-right: 1rem; }
-          CSS
+          cp _theme/style.css _theme/sf-logo.jpg _site/
           touch _site/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3

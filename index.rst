@@ -1,12 +1,12 @@
 Portland, Oregon, startup community
-======================
+===================================
 
 Portland does an incredibly good job of describing what's happening in the startup community anecdotally, but an incredibly poor job of quantifying what is actually happening. This will be an effort to better quantify and capture what's happening in Portland in regards to startups.
 
 CC0. This work is dedicated to the public domain under CC0 (https://creativecommons.org/publicdomain/zero/1.0/) To the extent possible under law, Rick Turoczy has waived all copyright and related or neighboring rights to the Portland startup community cheat sheet. This work is published in: United States.
 
 Quick start guide
-----------
+-----------------
 If you're interested in a quick tutorial on Portland startup community resources, visit:
 
 - Easy shortcuts to get you connected https://youtu.be/MzzK6qHu9bo
@@ -55,7 +55,7 @@ Community
      - Y Combinator "Work at a startup" (https://www.ycombinator.com/jobs)
 
 Coworking spaces
-----------
+----------------
 
 Active
 
@@ -139,7 +139,7 @@ Sourced from Calagator (https://calagator.org), Portland Startups Slack events c
      - VanTechy (https://www.meetup.com/vantechy/)
 
 Organizations
-----------
+-------------
 - Better Portland (https://wearebetterportland.com/)
 - Bricks Need Mortar (https://bricks-need-mortar.com/)
 - Built Oregon (https://builtoregon.com/)
@@ -159,7 +159,7 @@ Organizations
 - Zebras Unite (https://zebrasunite.coop/portland)
 
 Startup accelerators/studios
-----------
+----------------------------
 - Bend Outdoor Worx (http://bendoutdoorworx.com/)
 - Cambia Health Solutions (http://www.cambiahealth.com/companies/)
 - e1ectr0n (http://www.e1ectr0n.com/)
@@ -182,7 +182,7 @@ Startup accelerators/studios
 
 
 Venture Capital
-----------
+---------------
 - Coughdrop Capital (https://www.coughdropcapital.com/)
 - Elevate Capital (http://elevate.vc/)
 - Founder First Fund (https://www.founderfirst.vc/)
