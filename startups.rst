@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,198 (617 active, 175 exited, 406 defunct)
+**Current company count:** 1,199 (617 active, 174 exited, 408 defunct)
 
 Active
 ------
@@ -168,7 +168,7 @@ Active
 - `Eclypsium <https://eclypsium.com>`__
 - `Ecozoom <https://ecozoom.myshopify.com/>`__
 - `Edison Gauss <http://www.edisongauss.com>`__
-- `El Hempe Spirits <https://www.startengine.com>`__
+- `El Hempe Spirits <https://www.el-hempe.com>`__
 - `Elevation Lab <https://www.elevationlab.com>`__
 - `Eleven <https://www.elevensoftware.com/>`__
 - `Elkhorn Products <https://elkhornproducts.com>`__
@@ -533,7 +533,6 @@ Active
 - `Sturdy <https://www.sturdy.ai>`__
 - `Sublime Learning <https://sublimelms.com/>`__
 - `Suggestion Ox <https://suggestionox.com>`__
-- `Supportland <http://supportland.com>`__
 - `SupraSensor Technologies <http://www.suprasensor.com>`__
 - `Surge Motion <https://www.surgemotion.bio>`__
 - `SurgiVance <https://surgivance.com>`__
@@ -565,8 +564,9 @@ Active
 - `Tortis Sportswear <https://tortissportswear.com>`__
 - `Totem <https://totemlabs.com/>`__
 - `Trace <https://www.trace3d.app>`__
+- `Trace Biosciences <https://www.trace-bio.com>`__
 - `Trailhead Coffee Roasters <https://www.trailheadcoffeeroasters.com>`__
-- `TrailSpark <https://trailspark.com>`__
+- `Trailspark <https://www.trailspark.ai>`__
 - `Training to Impact <https://trainingtoimpact.com>`__
 - `Trakt <https://trakt.tv>`__
 - `Transformative Optics <https://www.transformativeoptics.com>`__
@@ -676,7 +676,6 @@ Exited
 - Ecobadlandz
 - Elemental
 - EllisLab
-- ESS Inc (formerly Energy Storage Systems)
 - Expensify
 - Extensis
 - Factor.io
@@ -910,6 +909,7 @@ Defunct
 - Emoome
 - Energy Kaizen
 - EnviJet
+- ESS Inc (formerly Energy Storage Systems; public, NYSE 2021; shut down 2026)
 - FastFigures
 - Favery
 - Find Wellness
@@ -1161,6 +1161,7 @@ Defunct
 - Subfund
 - Subscription Tools
 - SuperSenses
+- Supportland
 - TableHero
 - TablesUp
 - tagal.us
