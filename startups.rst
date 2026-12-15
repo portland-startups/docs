@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,198 (617 active, 174 exited, 407 defunct)
+**Current company count:** 1,198 (617 active, 175 exited, 406 defunct)
 
 Active
 ------
@@ -781,6 +781,7 @@ Exited
 - tindie.com
 - Tomegavax
 - Trapit
+- `Treehouse <startups/treehouse.rst>`__ (acquired by Xenon Partners, 2021)
 - Tripwire
 - Twistlock
 - twurl
@@ -827,7 +828,7 @@ Defunct
 - Athletemob
 - AudioName
 - Automagically
-- Avatron Software
+- `Avatron Software <startups/avatron.rst>`__
 - Ballroom
 - Betabook
 - Bigdaa
@@ -904,7 +905,7 @@ Defunct
 - Dwellingo
 - DXM
 - Earnings Calls
-- Earth Techling
+- `Earth Techling <startups/earthtechling.rst>`__
 - Elli
 - Emoome
 - Energy Kaizen
@@ -983,7 +984,7 @@ Defunct
 - ingridsolutions.com
 - Innerverse
 - Insidr
-- InstantAction
+- `InstantAction <startups/instantaction.rst>`__
 - iPhorest
 - `Iterasi <startups/iterasi.rst>`__
 - JourneyGym
@@ -1008,14 +1009,14 @@ Defunct
 - Livfly
 - Local Plate
 - Local Signal
-- Lora DiCarlo
+- `Lora DiCarlo <startups/loradicarlo.rst>`__
 - Lovely
 - lucid energy
 - Lucidium
 - LuDela
 - Lumeno.us
 - Lumiro
-- LUNARR
+- `LUNARR <startups/lunarr.rst>`__
 - `Ma Wovens <https://ma-wovens.com>`__
 - Made
 - Mailr.io
@@ -1043,7 +1044,7 @@ Defunct
 - Mountain Machine Games
 - M-Six
 - `Mugasha <startups/mugasha.rst>`__
-- Muut
+- `Muut <startups/muut.rst>`__
 - My Fit Check
 - My World News
 - `MyOpenID <startups/myopenid.rst>`__
@@ -1118,7 +1119,7 @@ Defunct
 - SEED
 - Selfpubd
 - Sell Simply
-- Sellvana
+- `Sellvana <startups/sellvana.rst>`__
 - Shopaddict
 - ShopAddikt
 - ShopMyPins
@@ -1170,13 +1171,12 @@ Defunct
 - Tender
 - Theme Dragon
 - Tiny Creative
-- Tique Box
+- `Tique Box <startups/tiquebox.rst>`__
 - Tixie
 - Together Underground
 - Torque Powered
 - TreasuRecycle
 - Treasurelicious
-- `Treehouse <https://teamtreehouse.com>`__
 - TrekDek
 - TriSano
 - Trisef Book
