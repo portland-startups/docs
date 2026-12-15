@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,199 (617 active, 174 exited, 408 defunct)
+**Current company count:** 1,199 (616 active, 174 exited, 409 defunct)
 
 Active
 ------
@@ -101,7 +101,6 @@ Active
 - `CenterSpace Software <https://www.centerspace.net>`__
 - `ChickTech <https://chicktech.org/>`__
 - `CiteAds <https://citeads.wordpress.com/>`__
-- `Citizenly <https://citizenly.com>`__
 - `CiviData <https://cividata.com>`__
 - `ClassHero <https://classhero.com>`__
 - `Clean Haus <https://clean.haus>`__
@@ -868,6 +867,7 @@ Defunct
 - ChoiceA
 - Chroma
 - `Churchkey Can Co <startups/churchkey.rst>`__
+- Citizenly
 - `CitySpeek <startups/cityspeek.rst>`__
 - Civil
 - Clear Memorial
