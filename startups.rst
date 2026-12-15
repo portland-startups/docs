@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,199 (618 active, 175 exited, 406 defunct)
+**Current company count:** 1,198 (617 active, 175 exited, 406 defunct)
 
 Active
 ------
@@ -259,7 +259,6 @@ Active
 - `Hydrolix <https://hydrolix.io/>`__
 - `Hyperlayer <https://www.hyperlayer.com/>`__
 - `HyperTexting <https://hypertexting.com>`__
-- `Icon <https://icon.com/>`__
 - `Icon Savings Plan <https://iconsavingsplan.com>`__
 - `Iggy <https://www.askiggy.com>`__
 - `Iliana Maura <https://ilianamaura.com>`__
