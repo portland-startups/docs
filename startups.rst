@@ -965,7 +965,7 @@ Defunct
 - hideNtweet
 - HighFive
 - Hintme
-- `Homeschool Snowboarding <http://homeschoolsnowboarding.com>`__
+- Homeschool Snowboarding
 - Howl at the Spoon
 - Hubbub Health
 - HulaHub
