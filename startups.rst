@@ -845,7 +845,7 @@ Defunct
 - Book Supply Co
 - Box Populi
 - Bproud
-- Brave Care
+- `Brave Care <startups/bravecare.rst>`__
 - Brickstr
 - Bright Neighbor
 - Brightwork
