@@ -51,12 +51,11 @@ a:hover, a:focus { color: var(--sf-link-dark); text-decoration: underline; text-
 
 h1, h2, h3, h1.title {
   font-family: "EB Garamond", Georgia, serif;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--sf-head);
-  line-height: 1.15;
-  letter-spacing: .2px;
+  line-height: 1.1;
 }
-h1, h1.title { font-size: 44px; margin: 0 0 22px; }
+h1, h1.title { font-size: 42px; margin: 0 0 22px; }
 h2 { font-size: 30px; margin: 48px 0 12px; }
 h3 { font-size: 24px; margin: 32px 0 8px; }
 h1 a, h2 a, h3 a, a.toc-backref { color: inherit; }
