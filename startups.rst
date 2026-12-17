@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,230 (619 active, 194 exited, 417 defunct)
+**Current company count:** 1,231 (620 active, 194 exited, 417 defunct)
 
 Active
 ------
@@ -16,6 +16,7 @@ Active
 - `Accumulus <https://accumulus.com/>`__
 - `Action Sprout <https://actionsprout.com>`__
 - `Act-On Software <https://act-on.com>`__
+- `AdLitho Technologies <https://engineering.oregonstate.edu/all-stories/two-startups-one-entrepreneurial-journey>`__
 - `Adre <https://adre.dev>`__
 - `AheadComputing <https://www.aheadcomputing.com>`__
 - `AI Strike <https://aistrike.com>`__
