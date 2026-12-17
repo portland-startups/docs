@@ -1,5 +1,5 @@
 /* Silicon Florist look for the Portland startups docs site.
-   Based on siliconflorist.com (Lenscap theme): Arvo headings,
+   Based on siliconflorist.com (Lenscap theme): EB Garamond headings,
    Roboto body at 19px, SF pink links, SF gray footer. */
 
 :root {
@@ -50,7 +50,7 @@ a:hover, a:focus { color: var(--sf-link-dark); text-decoration: underline; text-
 .sf-wrap { max-width: var(--sf-width); margin: 0 auto; padding: 44px 24px 72px; }
 
 h1, h2, h3, h1.title {
-  font-family: "Arvo", Georgia, serif;
+  font-family: "EB Garamond", Georgia, serif;
   font-weight: 700;
   color: var(--sf-head);
   line-height: 1.15;
