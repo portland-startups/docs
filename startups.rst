@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,231 (620 active, 194 exited, 417 defunct)
+**Current company count:** 1,230 (620 active, 193 exited, 417 defunct)
 
 Active
 ------
@@ -435,7 +435,7 @@ Active
 - `RAFT Syrups <https://raftsyrups.com>`__
 - `RallyCause <https://rallycause.com>`__
 - `Range Revolution <https://rangerevolution.com>`__
-- `Ranger EV <https://www.rangerev.co>`__
+- `Ranger EV <https://www.rangerev.co>`__ (formerly Ecobadlandz)
 - `Rap Grid <https://rapgrid.com/>`__
 - `Rapta <https://rapta.com>`__
 - `ReachTools.io <https://reachtools.io/>`__
@@ -681,7 +681,6 @@ Exited
 - Deviceflow
 - `dot dot dash <https://dotdotdash.com>`__ (formerly Stublisher)
 - EasyHome
-- Ecobadlandz
 - Electrical Geodesics (acquired by Philips, 2017)
 - Elemental (acquired by Amazon, 2015)
 - EllisLab
