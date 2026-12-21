@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,230 (620 active, 193 exited, 417 defunct)
+**Current company count:** 1,230 (621 active, 193 exited, 416 defunct)
 
 Active
 ------
@@ -139,6 +139,7 @@ Active
 - `Dappled Tonic <https://www.dappledtonic.com>`__
 - `Data Speaks <https://dataspeaks.ai>`__
 - `Dayo <https://www.dayo.co>`__
+- `db clay <https://dbclay.com>`__
 - `dBias <https://dbias.me>`__
 - `De Las Mias <https://delasmias.com>`__
 - `Deadstock Coffee <https://deadstockcoffee.com>`__
@@ -914,7 +915,6 @@ Defunct
 - DailyPath
 - Dart
 - Dashdok
-- `db clay <startups/dbclay.rst>`__
 - Dealdar
 - Deconstructed
 - Dedworks

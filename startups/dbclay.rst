@@ -1,7 +1,7 @@
 db clay
 =======
 
-:Status: Unverified (listed as Defunct, but dbclay.com is live and still sells wallet kits)
+:Status: Active (dbclay.com is live and sells Duct Tape Wallet Kits, checked December 21, 2026)
 :Website: https://dbclay.com
 :Founded: Portland, Oregon (founding year not found; press coverage dates from 2005)
 :Founders: Garett Stenson
