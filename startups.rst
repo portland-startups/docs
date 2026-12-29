@@ -5,7 +5,7 @@ This is an admittedly imperfect list of startups from Portland, the rest of Oreg
 
 Most of these companies have been covered on Silicon Florist (https://siliconflorist.com/). Active companies link to their home page. Exited lists companies that were acquired, merged, or went public. Defunct lists companies that no longer exist. When a company's status changes, move it to the right section and add a note in parens, e.g., (acquired by [Company name]) or (formerly [Previous name]). Know a company under Defunct that's still going? Add its home page and move it up to Active. 🦄 marks a company valued at $1 billion or more.
 
-**Current company count:** 1,231 (622 active, 193 exited, 416 defunct)
+**Current company count:** 1,232 (623 active, 193 exited, 416 defunct)
 
 Active
 ------
@@ -554,6 +554,7 @@ Active
 - `Teaminal <https://www.teaminal.com>`__
 - `TeamSnap <https://www.teamsnap.com>`__
 - `Tellagence <https://tellagence.ai>`__
+- `TextCamp <https://text.camp>`__
 - `thatDot <https://thatdot.com>`__
 - `Thread <https://thread.app>`__
 - `TickCheck <https://www.tickcheck.us>`__
