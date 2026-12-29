@@ -34,6 +34,7 @@ Community
 - Aggregated Portland tech event calendar (http://calagator.org/)
 - Portland technology events calendar (https://luma.com/pdx.tech)
 - Portland tech event calendar (https://portland-tech.topher-timemachine.workers.dev/)
+- Portland tech, startup, and other events (https://rsvpw.me/l/portland)
 - Asks & Offers (http://pdxstartups.switchboardhq.com/)
 - Community chat (https://pdxslack.com)
 - Local Mastodon instance (https://pdx.social/)
