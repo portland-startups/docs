@@ -50,8 +50,10 @@ Community
      - Silicon Forest from The Oregonian (https://www.oregonlive.com/silicon-forest/)
      - Techstars Startup Digest Portland (https://read.letterhead.email/techstars-portland)
 - Jobs
+     - PNW Jobs (https://pnwjobs.com/)
      - The Silicon Forest (https://www.thesiliconforest.com/)
      - Wellfound - Formerly AngelList Talent (https://angel.co/location/portland)
+     - What the Tech, Bend? job board (https://wearewhatthetech.com/jobs)
      - Who's hiring on Hacker News (https://hnhiring.com/locations/portland)
      - Y Combinator "Work at a startup" (https://www.ycombinator.com/jobs)
 
