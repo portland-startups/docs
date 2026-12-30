@@ -9,6 +9,7 @@ Quick start guide
 -----------------
 If you're interested in a quick tutorial on Portland startup community resources, visit:
 
+- How to quickly engage with the Portland startup community in 2027 https://siliconflorist.com/2026/12/30/how-to-quickly-engage-with-the-portland-startup-community-in-2027/
 - Easy shortcuts to get you connected https://youtu.be/MzzK6qHu9bo
 - How to Portland startup community 2025 https://www.youtube.com/watch?v=8E5DgHS8Ajs
 - How to connect with the Portland startup community https://siliconflorist.com/2025/07/08/how-to-connect-with-the-startup-community/
