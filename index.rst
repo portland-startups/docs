@@ -121,7 +121,7 @@ Sourced from Calagator (https://calagator.org), Portland Startups Slack events c
      - AI Tinkerers Portland (https://portland.aitinkerers.org/)
      - Blacks in Technology (https://www.meetup.com/pdx-blacks-in-technology-meetup/)
      - Bootstrap Startup (https://www.meetup.com/bootstrap-startup/)
-     - Climate Curious (https://climatecurious.splashthat.com/)
+     - Climate Curious (https://www.climatecurious.co/)
      - Demolicious (https://meetup.com/demolicious-portland/)
      - First Fridays @ Upstart Collective (https://calagator.org/venues/202397111)
      - founder.coffee (https://founder.coffee/)
